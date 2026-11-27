@@ -1,0 +1,6900 @@
+{
+ "lesson": "Level 1 · Module 3 · Lesson 6",
+ "lessonFile": "brand/course-source/teachable-transcripts/M3-L06-squat-p3.txt",
+ "speaker": "Slavin",
+ "look": "stage",
+ "duration": 349.68,
+ "sections": [
+  {
+   "index": 1,
+   "id": "intro",
+   "text": "In this next section, we're going to look at some other considerations relative to the squat, the barbell back squat.",
+   "lines": [
+    1,
+    2
+   ],
+   "transcript": [
+    "In this next section, we're going to look at some other considerations relative to the",
+    "squat, the barbell back squat."
+   ],
+   "start": 0.7400000000000001,
+   "end": 6.84,
+   "lessonStart": 2.46,
+   "lessonEnd": 8.56,
+   "words": [
+    {
+     "w": "In",
+     "start": 0.7400000000000001,
+     "end": 0.8600000000000002
+    },
+    {
+     "w": "this",
+     "start": 0.8600000000000002,
+     "end": 0.9600000000000003
+    },
+    {
+     "w": "next",
+     "start": 0.9600000000000003,
+     "end": 1.1800000000000002
+    },
+    {
+     "w": "section,",
+     "start": 1.1800000000000002,
+     "end": 1.7400000000000002
+    },
+    {
+     "w": "we're",
+     "start": 1.8000000000000003,
+     "end": 1.8900000000000001
+    },
+    {
+     "w": "going",
+     "start": 1.8900000000000001,
+     "end": 2.0000000000000004
+    },
+    {
+     "w": "to",
+     "start": 2.0000000000000004,
+     "end": 2.04
+    },
+    {
+     "w": "look",
+     "start": 2.04,
+     "end": 2.1500000000000004
+    },
+    {
+     "w": "at",
+     "start": 2.1500000000000004,
+     "end": 2.2700000000000005
+    },
+    {
+     "w": "some",
+     "start": 2.2700000000000005,
+     "end": 2.4000000000000004
+    },
+    {
+     "w": "other",
+     "start": 2.4000000000000004,
+     "end": 2.6000000000000005
+    },
+    {
+     "w": "considerations",
+     "start": 2.6000000000000005,
+     "end": 3.4000000000000004
+    },
+    {
+     "w": "relative",
+     "start": 3.4000000000000004,
+     "end": 3.92
+    },
+    {
+     "w": "to",
+     "start": 3.92,
+     "end": 3.96
+    },
+    {
+     "w": "the",
+     "start": 3.96,
+     "end": 4.08
+    },
+    {
+     "w": "squat,",
+     "start": 4.08,
+     "end": 4.74
+    },
+    {
+     "w": "the",
+     "start": 4.74,
+     "end": 5.02
+    },
+    {
+     "w": "barbell",
+     "start": 5.02,
+     "end": 5.68
+    },
+    {
+     "w": "back",
+     "start": 5.68,
+     "end": 6.529999999999999
+    },
+    {
+     "w": "squat.",
+     "start": 6.529999999999999,
+     "end": 6.84
+    }
+   ],
+   "cues": [
+    {
+     "kind": "title",
+     "text": "Bar placement and shoulder availability"
+    }
+   ],
+   "frame": "media/frames/t0.74.jpg",
+   "stills": [
+    {
+     "set": "stage-full",
+     "file": "f003.jpg",
+     "t": 3,
+     "url": "media/stills/stage-full/f003.jpg",
+     "mtime": 1795536046000
+    },
+    {
+     "set": "current",
+     "file": "t5.jpg",
+     "t": 5,
+     "url": "media/stills/current/t5.jpg",
+     "mtime": 1795530555000
+    },
+    {
+     "set": "final-review",
+     "file": "f006.jpg",
+     "t": 6,
+     "url": "media/stills/final-review/f006.jpg",
+     "mtime": 1795582162000
+    }
+   ],
+   "clips": [
+    {
+     "file": "theory-sample-241126-0-12-stage.mp4",
+     "url": "media/clips/theory-sample-241126-0-12-stage.mp4",
+     "size": 1244127,
+     "mtime": 1795531437000,
+     "from": 0,
+     "to": 12,
+     "set": "stage",
+     "full": false
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "id": "first",
+   "text": "And maybe one of the first things you should think about, I'm not trying to say there's an order to this or priority, but maybe one of the first things you might consider is do they have the available range of motion in their glenohumeral joint to abduct and externally rotate back to support the bar?",
+   "lines": [
+    3,
+    6
+   ],
+   "transcript": [
+    "And maybe one of the first things you should think about, I'm not trying to say there's",
+    "an order to this or priority, but maybe one of the first things you might consider is",
+    "do they have the available range of motion in their glenohumeral joint to abduct and",
+    "externally rotate back to support the bar?"
+   ],
+   "start": 6.84,
+   "end": 22.76,
+   "lessonStart": 8.56,
+   "lessonEnd": 24.48,
+   "words": [
+    {
+     "w": "And",
+     "start": 6.84,
+     "end": 6.959999999999999
+    },
+    {
+     "w": "maybe",
+     "start": 6.959999999999999,
+     "end": 7.16
+    },
+    {
+     "w": "one",
+     "start": 7.16,
+     "end": 7.279999999999999
+    },
+    {
+     "w": "of",
+     "start": 7.279999999999999,
+     "end": 7.359999999999999
+    },
+    {
+     "w": "the",
+     "start": 7.359999999999999,
+     "end": 7.479999999999999
+    },
+    {
+     "w": "first",
+     "start": 7.479999999999999,
+     "end": 7.68
+    },
+    {
+     "w": "things",
+     "start": 7.68,
+     "end": 7.92
+    },
+    {
+     "w": "you",
+     "start": 7.92,
+     "end": 8.04
+    },
+    {
+     "w": "should",
+     "start": 8.04,
+     "end": 8.28
+    },
+    {
+     "w": "think",
+     "start": 8.28,
+     "end": 8.479999999999999
+    },
+    {
+     "w": "about,",
+     "start": 8.479999999999999,
+     "end": 8.76
+    },
+    {
+     "w": "I'm",
+     "start": 8.76,
+     "end": 8.879999999999999
+    },
+    {
+     "w": "not",
+     "start": 8.879999999999999,
+     "end": 9.24
+    },
+    {
+     "w": "trying",
+     "start": 9.24,
+     "end": 9.29
+    },
+    {
+     "w": "to",
+     "start": 9.29,
+     "end": 9.44
+    },
+    {
+     "w": "say",
+     "start": 9.44,
+     "end": 9.45
+    },
+    {
+     "w": "there's",
+     "start": 9.45,
+     "end": 9.84
+    },
+    {
+     "w": "an",
+     "start": 9.84,
+     "end": 9.959999999999999
+    },
+    {
+     "w": "order",
+     "start": 9.959999999999999,
+     "end": 10.28
+    },
+    {
+     "w": "to",
+     "start": 10.28,
+     "end": 10.399999999999999
+    },
+    {
+     "w": "this",
+     "start": 10.399999999999999,
+     "end": 10.649999999999999
+    },
+    {
+     "w": "or",
+     "start": 10.649999999999999,
+     "end": 10.77
+    },
+    {
+     "w": "priority,",
+     "start": 10.77,
+     "end": 11.399999999999999
+    },
+    {
+     "w": "but",
+     "start": 11.399999999999999,
+     "end": 11.59
+    },
+    {
+     "w": "maybe",
+     "start": 11.59,
+     "end": 11.91
+    },
+    {
+     "w": "one",
+     "start": 11.91,
+     "end": 12.219999999999999
+    },
+    {
+     "w": "of",
+     "start": 12.219999999999999,
+     "end": 12.299999999999999
+    },
+    {
+     "w": "the",
+     "start": 12.299999999999999,
+     "end": 12.45
+    },
+    {
+     "w": "first",
+     "start": 12.45,
+     "end": 12.75
+    },
+    {
+     "w": "things",
+     "start": 12.75,
+     "end": 13.11
+    },
+    {
+     "w": "you",
+     "start": 13.11,
+     "end": 13.299999999999999
+    },
+    {
+     "w": "might",
+     "start": 13.299999999999999,
+     "end": 13.62
+    },
+    {
+     "w": "consider",
+     "start": 13.62,
+     "end": 14.129999999999999
+    },
+    {
+     "w": "is",
+     "start": 14.129999999999999,
+     "end": 14.359999999999998
+    },
+    {
+     "w": "do",
+     "start": 14.359999999999998,
+     "end": 14.519999999999998
+    },
+    {
+     "w": "they",
+     "start": 14.519999999999998,
+     "end": 14.85
+    },
+    {
+     "w": "have",
+     "start": 14.85,
+     "end": 15.179999999999998
+    },
+    {
+     "w": "the",
+     "start": 15.179999999999998,
+     "end": 15.429999999999998
+    },
+    {
+     "w": "available",
+     "start": 15.429999999999998,
+     "end": 16.19
+    },
+    {
+     "w": "range",
+     "start": 16.19,
+     "end": 16.77
+    },
+    {
+     "w": "of",
+     "start": 16.77,
+     "end": 16.96
+    },
+    {
+     "w": "motion",
+     "start": 16.96,
+     "end": 17.27
+    },
+    {
+     "w": "in",
+     "start": 17.27,
+     "end": 17.43
+    },
+    {
+     "w": "their",
+     "start": 17.43,
+     "end": 17.85
+    },
+    {
+     "w": "glenohumeral",
+     "start": 17.85,
+     "end": 18.82
+    },
+    {
+     "w": "joint",
+     "start": 18.82,
+     "end": 19.240000000000002
+    },
+    {
+     "w": "to",
+     "start": 19.240000000000002,
+     "end": 19.400000000000002
+    },
+    {
+     "w": "abduct",
+     "start": 19.400000000000002,
+     "end": 19.900000000000002
+    },
+    {
+     "w": "and",
+     "start": 19.900000000000002,
+     "end": 20.28
+    },
+    {
+     "w": "externally",
+     "start": 20.28,
+     "end": 20.93
+    },
+    {
+     "w": "rotate",
+     "start": 20.93,
+     "end": 21.32
+    },
+    {
+     "w": "back",
+     "start": 21.32,
+     "end": 21.580000000000002
+    },
+    {
+     "w": "to",
+     "start": 21.580000000000002,
+     "end": 21.71
+    },
+    {
+     "w": "support",
+     "start": 21.71,
+     "end": 22.16
+    },
+    {
+     "w": "the",
+     "start": 22.16,
+     "end": 22.35
+    },
+    {
+     "w": "bar?",
+     "start": 22.35,
+     "end": 22.76
+    }
+   ],
+   "cues": [
+    {
+     "kind": "key line",
+     "text": "do they have the available range of motion in their glenohumeral joint to abduct and externally rotate back to support the bar?"
+    }
+   ],
+   "frame": "media/frames/t6.84.jpg",
+   "stills": [
+    {
+     "set": "test1",
+     "file": "f008.jpg",
+     "t": 8,
+     "url": "media/stills/test1/f008.jpg",
+     "mtime": 1795583103000
+    },
+    {
+     "set": "sheet",
+     "file": "t008.30.jpg",
+     "t": 8.3,
+     "url": "media/stills/sheet/t008.30.jpg",
+     "mtime": 1795492736000
+    },
+    {
+     "set": "sheet",
+     "file": "t017.30.jpg",
+     "t": 17.3,
+     "url": "media/stills/sheet/t017.30.jpg",
+     "mtime": 1795492736000
+    },
+    {
+     "set": "final-review",
+     "file": "f018.jpg",
+     "t": 18,
+     "url": "media/stills/final-review/f018.jpg",
+     "mtime": 1795582162000
+    },
+    {
+     "set": "notes-b",
+     "file": "t020.00.jpg",
+     "t": 20,
+     "url": "media/stills/notes-b/t020.00.jpg",
+     "mtime": 1795575483000
+    }
+   ],
+   "clips": [
+    {
+     "file": "theory-sample-241126-0-12-stage.mp4",
+     "url": "media/clips/theory-sample-241126-0-12-stage.mp4",
+     "size": 1244127,
+     "mtime": 1795531437000,
+     "from": 0,
+     "to": 12,
+     "set": "stage",
+     "full": false
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "id": "safety",
+   "text": "Yes, I know there's our safety bar squats and other types of similar, newer ways to do this, but we are referring to the traditional barbell squat.",
+   "lines": [
+    7,
+    8
+   ],
+   "transcript": [
+    "Yes, I know there's our safety bar squats and other types of similar, newer ways to",
+    "do this, but we are referring to the traditional barbell squat."
+   ],
+   "start": 22.76,
+   "end": 31.04,
+   "lessonStart": 24.48,
+   "lessonEnd": 32.76,
+   "words": [
+    {
+     "w": "Yes,",
+     "start": 22.76,
+     "end": 23.07
+    },
+    {
+     "w": "I",
+     "start": 23.07,
+     "end": 23.130000000000003
+    },
+    {
+     "w": "know",
+     "start": 23.130000000000003,
+     "end": 23.380000000000003
+    },
+    {
+     "w": "there's",
+     "start": 23.380000000000003,
+     "end": 23.810000000000002
+    },
+    {
+     "w": "our",
+     "start": 23.810000000000002,
+     "end": 24
+    },
+    {
+     "w": "safety",
+     "start": 24,
+     "end": 24.380000000000003
+    },
+    {
+     "w": "bar",
+     "start": 24.380000000000003,
+     "end": 24.57
+    },
+    {
+     "w": "squats",
+     "start": 24.57,
+     "end": 25.14
+    },
+    {
+     "w": "and",
+     "start": 25.14,
+     "end": 25.36
+    },
+    {
+     "w": "other",
+     "start": 25.36,
+     "end": 25.450000000000003
+    },
+    {
+     "w": "types",
+     "start": 25.450000000000003,
+     "end": 25.76
+    },
+    {
+     "w": "of",
+     "start": 25.76,
+     "end": 25.880000000000003
+    },
+    {
+     "w": "similar,",
+     "start": 25.880000000000003,
+     "end": 26.44
+    },
+    {
+     "w": "newer",
+     "start": 26.44,
+     "end": 26.75
+    },
+    {
+     "w": "ways",
+     "start": 26.75,
+     "end": 27.01
+    },
+    {
+     "w": "to",
+     "start": 27.01,
+     "end": 27.200000000000003
+    },
+    {
+     "w": "do",
+     "start": 27.200000000000003,
+     "end": 27.330000000000002
+    },
+    {
+     "w": "this,",
+     "start": 27.330000000000002,
+     "end": 27.73
+    },
+    {
+     "w": "but",
+     "start": 27.73,
+     "end": 27.93
+    },
+    {
+     "w": "we",
+     "start": 27.93,
+     "end": 28.060000000000002
+    },
+    {
+     "w": "are",
+     "start": 28.060000000000002,
+     "end": 28.26
+    },
+    {
+     "w": "referring",
+     "start": 28.26,
+     "end": 28.87
+    },
+    {
+     "w": "to",
+     "start": 28.87,
+     "end": 29
+    },
+    {
+     "w": "the",
+     "start": 29,
+     "end": 29.66
+    },
+    {
+     "w": "traditional",
+     "start": 29.66,
+     "end": 29.950000000000003
+    },
+    {
+     "w": "barbell",
+     "start": 29.950000000000003,
+     "end": 30.42
+    },
+    {
+     "w": "squat.",
+     "start": 30.42,
+     "end": 31.04
+    }
+   ],
+   "cues": [
+    {
+     "kind": "bullet",
+     "text": "the traditional barbell squat"
+    }
+   ],
+   "frame": "media/frames/t22.76.jpg",
+   "stills": [
+    {
+     "set": "stage-b",
+     "file": "t025.00.jpg",
+     "t": 25,
+     "url": "media/stills/stage-b/t025.00.jpg",
+     "mtime": 1795531095000
+    },
+    {
+     "set": "stage-c",
+     "file": "t028.00.jpg",
+     "t": 28,
+     "url": "media/stills/stage-c/t028.00.jpg",
+     "mtime": 1795531528000
+    },
+    {
+     "set": "final-review",
+     "file": "f030.jpg",
+     "t": 30,
+     "url": "media/stills/final-review/f030.jpg",
+     "mtime": 1795582162000
+    },
+    {
+     "set": "stage-c",
+     "file": "t031.00.jpg",
+     "t": 31,
+     "url": "media/stills/stage-c/t031.00.jpg",
+     "mtime": 1795531528000
+    }
+   ],
+   "clips": []
+  },
+  {
+   "index": 4,
+   "id": "power",
+   "text": "And I can tell you, I used to be a power lifter in my younger days. And because of my breath terrible proportions, I had a very low bar squat. That bar was pretty far down my back. And the stress on the shoulder was high, but I was able to do it. Today to get back in that position is, let's just say it this way, not so comfortable.",
+   "lines": [
+    9,
+    13
+   ],
+   "transcript": [
+    "And I can tell you, I used to be a power lifter in my younger days.",
+    "And because of my breath terrible proportions, I had a very low bar squat.",
+    "That bar was pretty far down my back.",
+    "And the stress on the shoulder was high, but I was able to do it.",
+    "Today to get back in that position is, let's just say it this way, not so comfortable."
+   ],
+   "start": 31.04,
+   "end": 53.52,
+   "lessonStart": 32.76,
+   "lessonEnd": 55.24,
+   "words": [
+    {
+     "w": "And",
+     "start": 31.04,
+     "end": 31.25
+    },
+    {
+     "w": "I",
+     "start": 31.25,
+     "end": 31.32
+    },
+    {
+     "w": "can",
+     "start": 31.32,
+     "end": 31.53
+    },
+    {
+     "w": "tell",
+     "start": 31.53,
+     "end": 31.82
+    },
+    {
+     "w": "you,",
+     "start": 31.82,
+     "end": 32.17
+    },
+    {
+     "w": "I",
+     "start": 32.17,
+     "end": 32.24
+    },
+    {
+     "w": "used",
+     "start": 32.24,
+     "end": 32.53
+    },
+    {
+     "w": "to",
+     "start": 32.53,
+     "end": 32.67
+    },
+    {
+     "w": "be",
+     "start": 32.67,
+     "end": 32.81
+    },
+    {
+     "w": "a",
+     "start": 32.81,
+     "end": 32.88
+    },
+    {
+     "w": "power",
+     "start": 32.88,
+     "end": 33.45
+    },
+    {
+     "w": "lifter",
+     "start": 33.45,
+     "end": 33.660000000000004
+    },
+    {
+     "w": "in",
+     "start": 33.660000000000004,
+     "end": 33.800000000000004
+    },
+    {
+     "w": "my",
+     "start": 33.800000000000004,
+     "end": 33.95
+    },
+    {
+     "w": "younger",
+     "start": 33.95,
+     "end": 34.44
+    },
+    {
+     "w": "days.",
+     "start": 34.44,
+     "end": 35.04
+    },
+    {
+     "w": "And",
+     "start": 35.04,
+     "end": 35.24
+    },
+    {
+     "w": "because",
+     "start": 35.24,
+     "end": 35.7
+    },
+    {
+     "w": "of",
+     "start": 35.7,
+     "end": 35.83
+    },
+    {
+     "w": "my",
+     "start": 35.83,
+     "end": 35.96
+    },
+    {
+     "w": "breath",
+     "start": 35.96,
+     "end": 36.36
+    },
+    {
+     "w": "terrible",
+     "start": 36.36,
+     "end": 37.5
+    },
+    {
+     "w": "proportions,",
+     "start": 37.5,
+     "end": 37.75
+    },
+    {
+     "w": "I",
+     "start": 37.75,
+     "end": 37.81
+    },
+    {
+     "w": "had",
+     "start": 37.81,
+     "end": 38.01
+    },
+    {
+     "w": "a",
+     "start": 38.01,
+     "end": 38.07
+    },
+    {
+     "w": "very",
+     "start": 38.07,
+     "end": 38.33
+    },
+    {
+     "w": "low",
+     "start": 38.33,
+     "end": 38.53
+    },
+    {
+     "w": "bar",
+     "start": 38.53,
+     "end": 38.730000000000004
+    },
+    {
+     "w": "squat.",
+     "start": 38.730000000000004,
+     "end": 39.32
+    },
+    {
+     "w": "That",
+     "start": 39.32,
+     "end": 39.68
+    },
+    {
+     "w": "bar",
+     "start": 39.68,
+     "end": 39.95
+    },
+    {
+     "w": "was",
+     "start": 39.95,
+     "end": 40.22
+    },
+    {
+     "w": "pretty",
+     "start": 40.22,
+     "end": 40.75
+    },
+    {
+     "w": "far",
+     "start": 40.75,
+     "end": 41.02
+    },
+    {
+     "w": "down",
+     "start": 41.02,
+     "end": 41.38
+    },
+    {
+     "w": "my",
+     "start": 41.38,
+     "end": 41.78
+    },
+    {
+     "w": "back.",
+     "start": 41.78,
+     "end": 42.2
+    },
+    {
+     "w": "And",
+     "start": 42.2,
+     "end": 42.42
+    },
+    {
+     "w": "the",
+     "start": 42.42,
+     "end": 42.64
+    },
+    {
+     "w": "stress",
+     "start": 42.64,
+     "end": 43.09
+    },
+    {
+     "w": "on",
+     "start": 43.09,
+     "end": 43.24
+    },
+    {
+     "w": "the",
+     "start": 43.24,
+     "end": 43.46
+    },
+    {
+     "w": "shoulder",
+     "start": 43.46,
+     "end": 44.06
+    },
+    {
+     "w": "was",
+     "start": 44.06,
+     "end": 44.58
+    },
+    {
+     "w": "high,",
+     "start": 44.58,
+     "end": 44.81
+    },
+    {
+     "w": "but",
+     "start": 44.81,
+     "end": 44.95
+    },
+    {
+     "w": "I",
+     "start": 44.95,
+     "end": 45.02
+    },
+    {
+     "w": "was",
+     "start": 45.02,
+     "end": 45.24
+    },
+    {
+     "w": "able",
+     "start": 45.24,
+     "end": 45.550000000000004
+    },
+    {
+     "w": "to",
+     "start": 45.550000000000004,
+     "end": 45.69
+    },
+    {
+     "w": "do",
+     "start": 45.69,
+     "end": 45.84
+    },
+    {
+     "w": "it.",
+     "start": 45.84,
+     "end": 46.32
+    },
+    {
+     "w": "Today",
+     "start": 46.32,
+     "end": 46.800000000000004
+    },
+    {
+     "w": "to",
+     "start": 46.800000000000004,
+     "end": 46.99
+    },
+    {
+     "w": "get",
+     "start": 46.99,
+     "end": 47.28
+    },
+    {
+     "w": "back",
+     "start": 47.28,
+     "end": 47.660000000000004
+    },
+    {
+     "w": "in",
+     "start": 47.660000000000004,
+     "end": 47.85
+    },
+    {
+     "w": "that",
+     "start": 47.85,
+     "end": 48.78
+    },
+    {
+     "w": "position",
+     "start": 48.78,
+     "end": 49
+    },
+    {
+     "w": "is,",
+     "start": 49,
+     "end": 49.38
+    },
+    {
+     "w": "let's",
+     "start": 49.38,
+     "end": 49.86
+    },
+    {
+     "w": "just",
+     "start": 49.86,
+     "end": 50.24
+    },
+    {
+     "w": "say",
+     "start": 50.24,
+     "end": 50.53
+    },
+    {
+     "w": "it",
+     "start": 50.53,
+     "end": 50.74
+    },
+    {
+     "w": "this",
+     "start": 50.74,
+     "end": 51.1
+    },
+    {
+     "w": "way,",
+     "start": 51.1,
+     "end": 51.58
+    },
+    {
+     "w": "not",
+     "start": 51.58,
+     "end": 51.870000000000005
+    },
+    {
+     "w": "so",
+     "start": 51.870000000000005,
+     "end": 52.07
+    },
+    {
+     "w": "comfortable.",
+     "start": 52.07,
+     "end": 53.52
+    }
+   ],
+   "cues": [
+    {
+     "kind": "bullet",
+     "text": "a very low bar squat"
+    },
+    {
+     "kind": "bullet",
+     "text": "the stress on the shoulder was high"
+    }
+   ],
+   "frame": "media/frames/t31.04.jpg",
+   "stills": [
+    {
+     "set": "stage-c",
+     "file": "t035.00.jpg",
+     "t": 35,
+     "url": "media/stills/stage-c/t035.00.jpg",
+     "mtime": 1795531169000
+    },
+    {
+     "set": "sheet",
+     "file": "t038.30.jpg",
+     "t": 38.3,
+     "url": "media/stills/sheet/t038.30.jpg",
+     "mtime": 1795492736000
+    },
+    {
+     "set": "final-review",
+     "file": "f042.jpg",
+     "t": 42,
+     "url": "media/stills/final-review/f042.jpg",
+     "mtime": 1795582162000
+    },
+    {
+     "set": "test1",
+     "file": "f045.jpg",
+     "t": 45,
+     "url": "media/stills/test1/f045.jpg",
+     "mtime": 1795583103000
+    },
+    {
+     "set": "stage-c",
+     "file": "t046.00.jpg",
+     "t": 46,
+     "url": "media/stills/stage-c/t046.00.jpg",
+     "mtime": 1795531169000
+    },
+    {
+     "set": "notes-a",
+     "file": "t048.00.jpg",
+     "t": 48,
+     "url": "media/stills/notes-a/t048.00.jpg",
+     "mtime": 1795575295000
+    }
+   ],
+   "clips": [
+    {
+     "file": "theory-sample-241126-52-82-stage.mp4",
+     "url": "media/clips/theory-sample-241126-52-82-stage.mp4",
+     "size": 3742553,
+     "mtime": 1795531520000,
+     "from": 52,
+     "to": 82,
+     "set": "stage",
+     "full": false
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "id": "tradition",
+   "text": "But anyway, we have traditionally what's referred to as a high bar and low bar position. And we'll see here that, and this is not the most accurate drawings, but it'll help you see.",
+   "lines": [
+    14,
+    16
+   ],
+   "transcript": [
+    "But anyway, we have traditionally what's referred to as a high bar and low bar position.",
+    "And we'll see here that, and this is not the most accurate drawings, but it'll help you",
+    "see."
+   ],
+   "start": 53.52,
+   "end": 66.4,
+   "lessonStart": 55.24,
+   "lessonEnd": 68.12,
+   "words": [
+    {
+     "w": "But",
+     "start": 53.52,
+     "end": 53.76
+    },
+    {
+     "w": "anyway,",
+     "start": 53.76,
+     "end": 54.4
+    },
+    {
+     "w": "we",
+     "start": 54.4,
+     "end": 54.56
+    },
+    {
+     "w": "have",
+     "start": 54.56,
+     "end": 55.93
+    },
+    {
+     "w": "traditionally",
+     "start": 55.93,
+     "end": 56.120000000000005
+    },
+    {
+     "w": "what's",
+     "start": 56.120000000000005,
+     "end": 56.43
+    },
+    {
+     "w": "referred",
+     "start": 56.43,
+     "end": 57.050000000000004
+    },
+    {
+     "w": "to",
+     "start": 57.050000000000004,
+     "end": 57.21
+    },
+    {
+     "w": "as",
+     "start": 57.21,
+     "end": 57.39
+    },
+    {
+     "w": "a",
+     "start": 57.39,
+     "end": 57.45
+    },
+    {
+     "w": "high",
+     "start": 57.45,
+     "end": 57.77
+    },
+    {
+     "w": "bar",
+     "start": 57.77,
+     "end": 58.01
+    },
+    {
+     "w": "and",
+     "start": 58.01,
+     "end": 58.25
+    },
+    {
+     "w": "low",
+     "start": 58.25,
+     "end": 58.49
+    },
+    {
+     "w": "bar",
+     "start": 58.49,
+     "end": 58.730000000000004
+    },
+    {
+     "w": "position.",
+     "start": 58.730000000000004,
+     "end": 59.68
+    },
+    {
+     "w": "And",
+     "start": 59.68,
+     "end": 59.92
+    },
+    {
+     "w": "we'll",
+     "start": 59.92,
+     "end": 60.31
+    },
+    {
+     "w": "see",
+     "start": 60.31,
+     "end": 60.550000000000004
+    },
+    {
+     "w": "here",
+     "start": 60.550000000000004,
+     "end": 60.870000000000005
+    },
+    {
+     "w": "that,",
+     "start": 60.870000000000005,
+     "end": 61.34
+    },
+    {
+     "w": "and",
+     "start": 61.34,
+     "end": 61.58
+    },
+    {
+     "w": "this",
+     "start": 61.58,
+     "end": 62.06
+    },
+    {
+     "w": "is",
+     "start": 62.06,
+     "end": 62.28
+    },
+    {
+     "w": "not",
+     "start": 62.28,
+     "end": 62.3
+    },
+    {
+     "w": "the",
+     "start": 62.3,
+     "end": 62.540000000000006
+    },
+    {
+     "w": "most",
+     "start": 62.540000000000006,
+     "end": 62.86
+    },
+    {
+     "w": "accurate",
+     "start": 62.86,
+     "end": 63.489999999999995
+    },
+    {
+     "w": "drawings,",
+     "start": 63.489999999999995,
+     "end": 64.27
+    },
+    {
+     "w": "but",
+     "start": 64.27,
+     "end": 64.51
+    },
+    {
+     "w": "it'll",
+     "start": 64.51,
+     "end": 64.9
+    },
+    {
+     "w": "help",
+     "start": 64.9,
+     "end": 65.32000000000001
+    },
+    {
+     "w": "you",
+     "start": 65.32000000000001,
+     "end": 65.4
+    },
+    {
+     "w": "see.",
+     "start": 65.4,
+     "end": 66.4
+    }
+   ],
+   "cues": [
+    {
+     "kind": "label",
+     "text": "high bar and low bar position"
+    }
+   ],
+   "frame": "media/frames/t53.52.jpg",
+   "stills": [
+    {
+     "set": "final-review",
+     "file": "f054.jpg",
+     "t": 54,
+     "url": "media/stills/final-review/f054.jpg",
+     "mtime": 1795582162000
+    },
+    {
+     "set": "stage-c",
+     "file": "t056.00.jpg",
+     "t": 56,
+     "url": "media/stills/stage-c/t056.00.jpg",
+     "mtime": 1795531169000
+    },
+    {
+     "set": "motion-off",
+     "file": "t060.30.jpg",
+     "t": 60.3,
+     "url": "media/stills/motion-off/t060.30.jpg",
+     "mtime": 1795520061000
+    },
+    {
+     "set": "motion-off",
+     "file": "t060.70.jpg",
+     "t": 60.7,
+     "url": "media/stills/motion-off/t060.70.jpg",
+     "mtime": 1795520061000
+    },
+    {
+     "set": "motion-off",
+     "file": "t061.10.jpg",
+     "t": 61.1,
+     "url": "media/stills/motion-off/t061.10.jpg",
+     "mtime": 1795520061000
+    },
+    {
+     "set": "motion-off",
+     "file": "t061.50.jpg",
+     "t": 61.5,
+     "url": "media/stills/motion-off/t061.50.jpg",
+     "mtime": 1795520061000
+    },
+    {
+     "set": "motion-off",
+     "file": "t061.90.jpg",
+     "t": 61.9,
+     "url": "media/stills/motion-off/t061.90.jpg",
+     "mtime": 1795520061000
+    },
+    {
+     "set": "sheet",
+     "file": "t063.30.jpg",
+     "t": 63.3,
+     "url": "media/stills/sheet/t063.30.jpg",
+     "mtime": 1795492736000
+    },
+    {
+     "set": "coo4",
+     "file": "t066.00.jpg",
+     "t": 66,
+     "url": "media/stills/coo4/t066.00.jpg",
+     "mtime": 1795739853000
+    }
+   ],
+   "clips": [
+    {
+     "file": "theory-sample-241126-52-82-stage.mp4",
+     "url": "media/clips/theory-sample-241126-52-82-stage.mp4",
+     "size": 3742553,
+     "mtime": 1795531520000,
+     "from": 52,
+     "to": 82,
+     "set": "stage",
+     "full": false
+    },
+    {
+     "file": "theory-sample-241126-59.5-63-motion-off.mp4",
+     "url": "media/clips/theory-sample-241126-59.5-63-motion-off.mp4",
+     "size": 836393,
+     "mtime": 1795520222000,
+     "from": 59.5,
+     "to": 63,
+     "set": "motion-off",
+     "full": false
+    },
+    {
+     "file": "theory-sample-241126-59.5-63-motion-on.mp4",
+     "url": "media/clips/theory-sample-241126-59.5-63-motion-on.mp4",
+     "size": 846230,
+     "mtime": 1795520207000,
+     "from": 59.5,
+     "to": 63,
+     "set": "motion-on",
+     "full": false
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "id": "middle",
+   "text": "On the middle, you have what's referred to as a high bar squat. On the right, you have what's referred to as a more low bar squat.",
+   "lines": [
+    17,
+    18
+   ],
+   "transcript": [
+    "On the middle, you have what's referred to as a high bar squat.",
+    "On the right, you have what's referred to as a more low bar squat."
+   ],
+   "start": 66.4,
+   "end": 73.24,
+   "lessonStart": 68.12,
+   "lessonEnd": 74.96,
+   "words": [
+    {
+     "w": "On",
+     "start": 66.4,
+     "end": 66.54
+    },
+    {
+     "w": "the",
+     "start": 66.54,
+     "end": 66.76
+    },
+    {
+     "w": "middle,",
+     "start": 66.76,
+     "end": 67.33
+    },
+    {
+     "w": "you",
+     "start": 67.33,
+     "end": 67.55
+    },
+    {
+     "w": "have",
+     "start": 67.55,
+     "end": 67.84
+    },
+    {
+     "w": "what's",
+     "start": 67.84,
+     "end": 68.85
+    },
+    {
+     "w": "referred",
+     "start": 68.85,
+     "end": 68.99
+    },
+    {
+     "w": "to",
+     "start": 68.99,
+     "end": 69.01
+    },
+    {
+     "w": "as",
+     "start": 69.01,
+     "end": 69.13
+    },
+    {
+     "w": "a",
+     "start": 69.13,
+     "end": 69.2
+    },
+    {
+     "w": "high",
+     "start": 69.2,
+     "end": 69.49
+    },
+    {
+     "w": "bar",
+     "start": 69.49,
+     "end": 69.75
+    },
+    {
+     "w": "squat.",
+     "start": 69.75,
+     "end": 70.36
+    },
+    {
+     "w": "On",
+     "start": 70.36,
+     "end": 70.46000000000001
+    },
+    {
+     "w": "the",
+     "start": 70.46000000000001,
+     "end": 70.61
+    },
+    {
+     "w": "right,",
+     "start": 70.61,
+     "end": 70.96000000000001
+    },
+    {
+     "w": "you",
+     "start": 70.96000000000001,
+     "end": 71.11
+    },
+    {
+     "w": "have",
+     "start": 71.11,
+     "end": 71.31
+    },
+    {
+     "w": "what's",
+     "start": 71.31,
+     "end": 71.61
+    },
+    {
+     "w": "referred",
+     "start": 71.61,
+     "end": 72.02
+    },
+    {
+     "w": "to",
+     "start": 72.02,
+     "end": 72.12
+    },
+    {
+     "w": "as",
+     "start": 72.12,
+     "end": 72.22
+    },
+    {
+     "w": "a",
+     "start": 72.22,
+     "end": 72.27
+    },
+    {
+     "w": "more",
+     "start": 72.27,
+     "end": 72.47
+    },
+    {
+     "w": "low",
+     "start": 72.47,
+     "end": 72.77
+    },
+    {
+     "w": "bar",
+     "start": 72.77,
+     "end": 72.96000000000001
+    },
+    {
+     "w": "squat.",
+     "start": 72.96000000000001,
+     "end": 73.24
+    }
+   ],
+   "cues": [
+    {
+     "kind": "label",
+     "text": "high bar squat"
+    },
+    {
+     "kind": "label",
+     "text": "low bar squat"
+    },
+    {
+     "kind": "chip",
+     "text": "high bar squat"
+    },
+    {
+     "kind": "chip",
+     "text": "low bar squat"
+    }
+   ],
+   "frame": "media/frames/t66.40.jpg",
+   "stills": [
+    {
+     "set": "builder",
+     "file": "t066.50.jpg",
+     "t": 66.5,
+     "url": "media/stills/builder/t066.50.jpg",
+     "mtime": 1795740387000
+    },
+    {
+     "set": "notes-a",
+     "file": "t070.00.jpg",
+     "t": 70,
+     "url": "media/stills/notes-a/t070.00.jpg",
+     "mtime": 1795575295000
+    }
+   ],
+   "clips": [
+    {
+     "file": "theory-sample-241126-66.4-73.2-builder.mp4",
+     "url": "media/clips/theory-sample-241126-66.4-73.2-builder.mp4",
+     "size": 779855,
+     "mtime": 1795740613000,
+     "from": 66.4,
+     "to": 73.2,
+     "set": "builder",
+     "full": false
+    },
+    {
+     "file": "theory-sample-241126-52-82-stage.mp4",
+     "url": "media/clips/theory-sample-241126-52-82-stage.mp4",
+     "size": 3742553,
+     "mtime": 1795531520000,
+     "from": 52,
+     "to": 82,
+     "set": "stage",
+     "full": false
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "id": "lower",
+   "text": "And I hope you can see very clearly that the lower bar squat, keeping center of mass over base of support will require or bias more towards the hip joint or hip extensors.",
+   "lines": [
+    19,
+    20
+   ],
+   "transcript": [
+    "And I hope you can see very clearly that the lower bar squat, keeping center of mass over",
+    "base of support will require or bias more towards the hip joint or hip extensors."
+   ],
+   "start": 73.24,
+   "end": 85.2,
+   "lessonStart": 74.96,
+   "lessonEnd": 86.92,
+   "words": [
+    {
+     "w": "And",
+     "start": 73.24,
+     "end": 73.44
+    },
+    {
+     "w": "I",
+     "start": 73.44,
+     "end": 73.51
+    },
+    {
+     "w": "hope",
+     "start": 73.51,
+     "end": 73.78
+    },
+    {
+     "w": "you",
+     "start": 73.78,
+     "end": 73.98
+    },
+    {
+     "w": "can",
+     "start": 73.98,
+     "end": 74.18
+    },
+    {
+     "w": "see",
+     "start": 74.18,
+     "end": 74.38
+    },
+    {
+     "w": "very",
+     "start": 74.38,
+     "end": 74.65
+    },
+    {
+     "w": "clearly",
+     "start": 74.65,
+     "end": 75.13
+    },
+    {
+     "w": "that",
+     "start": 75.13,
+     "end": 75.6
+    },
+    {
+     "w": "the",
+     "start": 75.6,
+     "end": 75.84
+    },
+    {
+     "w": "lower",
+     "start": 75.84,
+     "end": 75.94
+    },
+    {
+     "w": "bar",
+     "start": 75.94,
+     "end": 76.15
+    },
+    {
+     "w": "squat,",
+     "start": 76.15,
+     "end": 76.61
+    },
+    {
+     "w": "keeping",
+     "start": 76.61,
+     "end": 77.13
+    },
+    {
+     "w": "center",
+     "start": 77.13,
+     "end": 77.5
+    },
+    {
+     "w": "of",
+     "start": 77.5,
+     "end": 77.66
+    },
+    {
+     "w": "mass",
+     "start": 77.66,
+     "end": 77.9
+    },
+    {
+     "w": "over",
+     "start": 77.9,
+     "end": 78.32000000000001
+    },
+    {
+     "w": "base",
+     "start": 78.32000000000001,
+     "end": 78.71000000000001
+    },
+    {
+     "w": "of",
+     "start": 78.71000000000001,
+     "end": 78.9
+    },
+    {
+     "w": "support",
+     "start": 78.9,
+     "end": 79.59
+    },
+    {
+     "w": "will",
+     "start": 79.59,
+     "end": 80.67
+    },
+    {
+     "w": "require",
+     "start": 80.67,
+     "end": 80.78
+    },
+    {
+     "w": "or",
+     "start": 80.78,
+     "end": 80.93
+    },
+    {
+     "w": "bias",
+     "start": 80.93,
+     "end": 81.25
+    },
+    {
+     "w": "more",
+     "start": 81.25,
+     "end": 81.64
+    },
+    {
+     "w": "towards",
+     "start": 81.64,
+     "end": 82.33
+    },
+    {
+     "w": "the",
+     "start": 82.33,
+     "end": 82.62
+    },
+    {
+     "w": "hip",
+     "start": 82.62,
+     "end": 82.91
+    },
+    {
+     "w": "joint",
+     "start": 82.91,
+     "end": 83.4
+    },
+    {
+     "w": "or",
+     "start": 83.4,
+     "end": 83.59
+    },
+    {
+     "w": "hip",
+     "start": 83.59,
+     "end": 83.88
+    },
+    {
+     "w": "extensors.",
+     "start": 83.88,
+     "end": 85.2
+    }
+   ],
+   "cues": [
+    {
+     "kind": "label",
+     "text": "center of mass over base of support"
+    },
+    {
+     "kind": "label",
+     "text": "hip joint or hip extensors"
+    },
+    {
+     "kind": "coo",
+     "text": "Leant forwards"
+    },
+    {
+     "kind": "coo",
+     "text": "Most hip biased"
+    }
+   ],
+   "frame": "media/frames/t73.24.jpg",
+   "stills": [
+    {
+     "set": "sheet",
+     "file": "t076.30.jpg",
+     "t": 76.3,
+     "url": "media/stills/sheet/t076.30.jpg",
+     "mtime": 1795492736000
+    },
+    {
+     "set": "final-review",
+     "file": "f078.jpg",
+     "t": 78,
+     "url": "media/stills/final-review/f078.jpg",
+     "mtime": 1795582162000
+    },
+    {
+     "set": "coo3",
+     "file": "t080.00.jpg",
+     "t": 80,
+     "url": "media/stills/coo3/t080.00.jpg",
+     "mtime": 1795739810000
+    },
+    {
+     "set": "test1",
+     "file": "f085.jpg",
+     "t": 85,
+     "url": "media/stills/test1/f085.jpg",
+     "mtime": 1795583103000
+    }
+   ],
+   "clips": [
+    {
+     "file": "theory-sample-241126-52-82-stage.mp4",
+     "url": "media/clips/theory-sample-241126-52-82-stage.mp4",
+     "size": 3742553,
+     "mtime": 1795531520000,
+     "from": 52,
+     "to": 82,
+     "set": "stage",
+     "full": false
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "id": "higher",
+   "text": "A higher bar position will keep you more upright and both joints are involved, but maybe allow a little more emphasis on the knee or quadriceps.",
+   "lines": [
+    21,
+    22
+   ],
+   "transcript": [
+    "A higher bar position will keep you more upright and both joints are involved, but maybe allow",
+    "a little more emphasis on the knee or quadriceps."
+   ],
+   "start": 85.2,
+   "end": 97.92,
+   "lessonStart": 86.92,
+   "lessonEnd": 99.64,
+   "words": [
+    {
+     "w": "A",
+     "start": 85.2,
+     "end": 85.3
+    },
+    {
+     "w": "higher",
+     "start": 85.3,
+     "end": 85.94
+    },
+    {
+     "w": "bar",
+     "start": 85.94,
+     "end": 86.26
+    },
+    {
+     "w": "position",
+     "start": 86.26,
+     "end": 87.53
+    },
+    {
+     "w": "will",
+     "start": 87.53,
+     "end": 87.8
+    },
+    {
+     "w": "keep",
+     "start": 87.8,
+     "end": 87.95
+    },
+    {
+     "w": "you",
+     "start": 87.95,
+     "end": 88.26
+    },
+    {
+     "w": "more",
+     "start": 88.26,
+     "end": 88.69
+    },
+    {
+     "w": "upright",
+     "start": 88.69,
+     "end": 89.45
+    },
+    {
+     "w": "and",
+     "start": 89.45,
+     "end": 89.79
+    },
+    {
+     "w": "both",
+     "start": 89.79,
+     "end": 90.18
+    },
+    {
+     "w": "joints",
+     "start": 90.18,
+     "end": 90.84
+    },
+    {
+     "w": "are",
+     "start": 90.84,
+     "end": 91.2
+    },
+    {
+     "w": "involved,",
+     "start": 91.2,
+     "end": 92.2
+    },
+    {
+     "w": "but",
+     "start": 92.2,
+     "end": 92.52
+    },
+    {
+     "w": "maybe",
+     "start": 92.52,
+     "end": 93.57000000000001
+    },
+    {
+     "w": "allow",
+     "start": 93.57000000000001,
+     "end": 93.68
+    },
+    {
+     "w": "a",
+     "start": 93.68,
+     "end": 93.77
+    },
+    {
+     "w": "little",
+     "start": 93.77,
+     "end": 94.36
+    },
+    {
+     "w": "more",
+     "start": 94.36,
+     "end": 94.75
+    },
+    {
+     "w": "emphasis",
+     "start": 94.75,
+     "end": 95.53
+    },
+    {
+     "w": "on",
+     "start": 95.53,
+     "end": 96.01
+    },
+    {
+     "w": "the",
+     "start": 96.01,
+     "end": 96.28
+    },
+    {
+     "w": "knee",
+     "start": 96.28,
+     "end": 96.4
+    },
+    {
+     "w": "or",
+     "start": 96.4,
+     "end": 96.59
+    },
+    {
+     "w": "quadriceps.",
+     "start": 96.59,
+     "end": 97.92
+    }
+   ],
+   "cues": [
+    {
+     "kind": "label",
+     "text": "more upright"
+    },
+    {
+     "kind": "label",
+     "text": "knee or quadriceps"
+    },
+    {
+     "kind": "bullet",
+     "text": "more upright"
+    },
+    {
+     "kind": "coo",
+     "text": "Less hip biased"
+    }
+   ],
+   "frame": "media/frames/t85.20.jpg",
+   "stills": [
+    {
+     "set": "final-review",
+     "file": "f090.jpg",
+     "t": 90,
+     "url": "media/stills/final-review/f090.jpg",
+     "mtime": 1795582162000
+    },
+    {
+     "set": "coo3",
+     "file": "t092.00.jpg",
+     "t": 92,
+     "url": "media/stills/coo3/t092.00.jpg",
+     "mtime": 1795739812000
+    },
+    {
+     "set": "sheet",
+     "file": "t094.30.jpg",
+     "t": 94.3,
+     "url": "media/stills/sheet/t094.30.jpg",
+     "mtime": 1795492736000
+    },
+    {
+     "set": "notes-a",
+     "file": "t095.00.jpg",
+     "t": 95,
+     "url": "media/stills/notes-a/t095.00.jpg",
+     "mtime": 1795575296000
+    }
+   ],
+   "clips": []
+  },
+  {
+   "index": 9,
+   "id": "third",
+   "text": "Now the third one on the left, something we haven't talked about yet is referred to as a front squat. Very popular exercise in a lot of athletic endeavors.",
+   "lines": [
+    23,
+    25
+   ],
+   "transcript": [
+    "Now the third one on the left, something we haven't talked about yet is referred to as",
+    "a front squat.",
+    "Very popular exercise in a lot of athletic endeavors."
+   ],
+   "start": 97.92,
+   "end": 109.36,
+   "lessonStart": 99.64,
+   "lessonEnd": 111.08,
+   "words": [
+    {
+     "w": "Now",
+     "start": 97.92,
+     "end": 98.13
+    },
+    {
+     "w": "the",
+     "start": 98.13,
+     "end": 98.34
+    },
+    {
+     "w": "third",
+     "start": 98.34,
+     "end": 98.69
+    },
+    {
+     "w": "one",
+     "start": 98.69,
+     "end": 98.9
+    },
+    {
+     "w": "on",
+     "start": 98.9,
+     "end": 99.04
+    },
+    {
+     "w": "the",
+     "start": 99.04,
+     "end": 99.25
+    },
+    {
+     "w": "left,",
+     "start": 99.25,
+     "end": 100.3
+    },
+    {
+     "w": "something",
+     "start": 100.3,
+     "end": 100.38
+    },
+    {
+     "w": "we",
+     "start": 100.38,
+     "end": 100.53
+    },
+    {
+     "w": "haven't",
+     "start": 100.53,
+     "end": 100.93
+    },
+    {
+     "w": "talked",
+     "start": 100.93,
+     "end": 101.35
+    },
+    {
+     "w": "about",
+     "start": 101.35,
+     "end": 101.7
+    },
+    {
+     "w": "yet",
+     "start": 101.7,
+     "end": 101.91
+    },
+    {
+     "w": "is",
+     "start": 101.91,
+     "end": 102.05
+    },
+    {
+     "w": "referred",
+     "start": 102.05,
+     "end": 102.61
+    },
+    {
+     "w": "to",
+     "start": 102.61,
+     "end": 102.75
+    },
+    {
+     "w": "as",
+     "start": 102.75,
+     "end": 102.92
+    },
+    {
+     "w": "a",
+     "start": 102.92,
+     "end": 103.08
+    },
+    {
+     "w": "front",
+     "start": 103.08,
+     "end": 103.92
+    },
+    {
+     "w": "squat.",
+     "start": 103.92,
+     "end": 105.28
+    },
+    {
+     "w": "Very",
+     "start": 105.28,
+     "end": 105.62
+    },
+    {
+     "w": "popular",
+     "start": 105.62,
+     "end": 106.22
+    },
+    {
+     "w": "exercise",
+     "start": 106.22,
+     "end": 106.91
+    },
+    {
+     "w": "in",
+     "start": 106.91,
+     "end": 107.08
+    },
+    {
+     "w": "a",
+     "start": 107.08,
+     "end": 107.16
+    },
+    {
+     "w": "lot",
+     "start": 107.16,
+     "end": 107.42
+    },
+    {
+     "w": "of",
+     "start": 107.42,
+     "end": 107.88
+    },
+    {
+     "w": "athletic",
+     "start": 107.88,
+     "end": 108.28
+    },
+    {
+     "w": "endeavors.",
+     "start": 108.28,
+     "end": 109.36
+    }
+   ],
+   "cues": [
+    {
+     "kind": "label",
+     "text": "front squat"
+    }
+   ],
+   "frame": "media/frames/t97.92.jpg",
+   "stills": [
+    {
+     "set": "coo4",
+     "file": "t100.00.jpg",
+     "t": 100,
+     "url": "media/stills/coo4/t100.00.jpg",
+     "mtime": 1795739853000
+    },
+    {
+     "set": "final-review",
+     "file": "f102.jpg",
+     "t": 102,
+     "url": "media/stills/final-review/f102.jpg",
+     "mtime": 1795582162000
+    },
+    {
+     "set": "notes-b",
+     "file": "t104.00.jpg",
+     "t": 104,
+     "url": "media/stills/notes-b/t104.00.jpg",
+     "mtime": 1795575483000
+    },
+    {
+     "set": "sheet",
+     "file": "t104.30.jpg",
+     "t": 104.3,
+     "url": "media/stills/sheet/t104.30.jpg",
+     "mtime": 1795492736000
+    },
+    {
+     "set": "notes-b",
+     "file": "t106.00.jpg",
+     "t": 106,
+     "url": "media/stills/notes-b/t106.00.jpg",
+     "mtime": 1795575483000
+    }
+   ],
+   "clips": []
+  },
+  {
+   "index": 10,
+   "id": "favorable",
+   "text": "And don't take what I'm about to say too seriously, but we refer to a front bar squat as a squat with a bar in a really not so favorable position.",
+   "lines": [
+    26,
+    27
+   ],
+   "transcript": [
+    "And don't take what I'm about to say too seriously, but we refer to a front bar squat",
+    "as a squat with a bar in a really not so favorable position."
+   ],
+   "start": 109.36,
+   "end": 119.56,
+   "lessonStart": 111.08,
+   "lessonEnd": 121.28,
+   "words": [
+    {
+     "w": "And",
+     "start": 109.36,
+     "end": 109.62
+    },
+    {
+     "w": "don't",
+     "start": 109.62,
+     "end": 110.05
+    },
+    {
+     "w": "take",
+     "start": 110.05,
+     "end": 110.4
+    },
+    {
+     "w": "what",
+     "start": 110.4,
+     "end": 110.75
+    },
+    {
+     "w": "I'm",
+     "start": 110.75,
+     "end": 111
+    },
+    {
+     "w": "about",
+     "start": 111,
+     "end": 111.44
+    },
+    {
+     "w": "to",
+     "start": 111.44,
+     "end": 111.82000000000001
+    },
+    {
+     "w": "say",
+     "start": 111.82000000000001,
+     "end": 111.96000000000001
+    },
+    {
+     "w": "too",
+     "start": 111.96000000000001,
+     "end": 112.13
+    },
+    {
+     "w": "seriously,",
+     "start": 112.13,
+     "end": 113.09
+    },
+    {
+     "w": "but",
+     "start": 113.09,
+     "end": 113.35
+    },
+    {
+     "w": "we",
+     "start": 113.35,
+     "end": 113.52
+    },
+    {
+     "w": "refer",
+     "start": 113.52,
+     "end": 113.96000000000001
+    },
+    {
+     "w": "to",
+     "start": 113.96000000000001,
+     "end": 114.13
+    },
+    {
+     "w": "a",
+     "start": 114.13,
+     "end": 114.21000000000001
+    },
+    {
+     "w": "front",
+     "start": 114.21000000000001,
+     "end": 114.65
+    },
+    {
+     "w": "bar",
+     "start": 114.65,
+     "end": 114.91
+    },
+    {
+     "w": "squat",
+     "start": 114.91,
+     "end": 115.44
+    },
+    {
+     "w": "as",
+     "start": 115.44,
+     "end": 115.6
+    },
+    {
+     "w": "a",
+     "start": 115.6,
+     "end": 115.68
+    },
+    {
+     "w": "squat",
+     "start": 115.68,
+     "end": 116.09
+    },
+    {
+     "w": "with",
+     "start": 116.09,
+     "end": 116.41
+    },
+    {
+     "w": "a",
+     "start": 116.41,
+     "end": 116.49
+    },
+    {
+     "w": "bar",
+     "start": 116.49,
+     "end": 116.73
+    },
+    {
+     "w": "in",
+     "start": 116.73,
+     "end": 116.89
+    },
+    {
+     "w": "a",
+     "start": 116.89,
+     "end": 116.97
+    },
+    {
+     "w": "really",
+     "start": 116.97,
+     "end": 117.46000000000001
+    },
+    {
+     "w": "not",
+     "start": 117.46000000000001,
+     "end": 117.86
+    },
+    {
+     "w": "so",
+     "start": 117.86,
+     "end": 118.04
+    },
+    {
+     "w": "favorable",
+     "start": 118.04,
+     "end": 118.6
+    },
+    {
+     "w": "position.",
+     "start": 118.6,
+     "end": 119.56
+    }
+   ],
+   "cues": [
+    {
+     "kind": "coo",
+     "text": "Bar in an awkward position to manage higher loads"
+    }
+   ],
+   "frame": "media/frames/t109.36.jpg",
+   "stills": [
+    {
+     "set": "final-review",
+     "file": "f114.jpg",
+     "t": 114,
+     "url": "media/stills/final-review/f114.jpg",
+     "mtime": 1795582163000
+    }
+   ],
+   "clips": []
+  },
+  {
+   "index": 11,
+   "id": "limited",
+   "text": "You're going to be very limited in terms of load relative to how much you can handle here. I'm not saying you shouldn't do that. I'm just saying here's some things to think about.",
+   "lines": [
+    28,
+    30
+   ],
+   "transcript": [
+    "You're going to be very limited in terms of load relative to how much you can handle here.",
+    "I'm not saying you shouldn't do that.",
+    "I'm just saying here's some things to think about."
+   ],
+   "start": 119.56,
+   "end": 128.2,
+   "lessonStart": 121.28,
+   "lessonEnd": 129.92,
+   "words": [
+    {
+     "w": "You're",
+     "start": 119.56,
+     "end": 119.88
+    },
+    {
+     "w": "going",
+     "start": 119.88,
+     "end": 120.16
+    },
+    {
+     "w": "to",
+     "start": 120.16,
+     "end": 120.27
+    },
+    {
+     "w": "be",
+     "start": 120.27,
+     "end": 120.38
+    },
+    {
+     "w": "very",
+     "start": 120.38,
+     "end": 120.6
+    },
+    {
+     "w": "limited",
+     "start": 120.6,
+     "end": 120.99
+    },
+    {
+     "w": "in",
+     "start": 120.99,
+     "end": 121.1
+    },
+    {
+     "w": "terms",
+     "start": 121.1,
+     "end": 121.38
+    },
+    {
+     "w": "of",
+     "start": 121.38,
+     "end": 121.49
+    },
+    {
+     "w": "load",
+     "start": 121.49,
+     "end": 122.02
+    },
+    {
+     "w": "relative",
+     "start": 122.02,
+     "end": 122.17
+    },
+    {
+     "w": "to",
+     "start": 122.17,
+     "end": 122.27
+    },
+    {
+     "w": "how",
+     "start": 122.27,
+     "end": 122.43
+    },
+    {
+     "w": "much",
+     "start": 122.43,
+     "end": 122.65
+    },
+    {
+     "w": "you",
+     "start": 122.65,
+     "end": 122.81
+    },
+    {
+     "w": "can",
+     "start": 122.81,
+     "end": 122.98
+    },
+    {
+     "w": "handle",
+     "start": 122.98,
+     "end": 123.3
+    },
+    {
+     "w": "here.",
+     "start": 123.3,
+     "end": 123.8
+    },
+    {
+     "w": "I'm",
+     "start": 123.8,
+     "end": 124.01
+    },
+    {
+     "w": "not",
+     "start": 124.01,
+     "end": 124.22
+    },
+    {
+     "w": "saying",
+     "start": 124.22,
+     "end": 124.64
+    },
+    {
+     "w": "you",
+     "start": 124.64,
+     "end": 124.85
+    },
+    {
+     "w": "shouldn't",
+     "start": 124.85,
+     "end": 125.48
+    },
+    {
+     "w": "do",
+     "start": 125.48,
+     "end": 125.62
+    },
+    {
+     "w": "that.",
+     "start": 125.62,
+     "end": 126.12
+    },
+    {
+     "w": "I'm",
+     "start": 126.12,
+     "end": 126.25
+    },
+    {
+     "w": "just",
+     "start": 126.25,
+     "end": 126.43
+    },
+    {
+     "w": "saying",
+     "start": 126.43,
+     "end": 126.71000000000001
+    },
+    {
+     "w": "here's",
+     "start": 126.71000000000001,
+     "end": 126.97999999999999
+    },
+    {
+     "w": "some",
+     "start": 126.97999999999999,
+     "end": 127.16
+    },
+    {
+     "w": "things",
+     "start": 127.16,
+     "end": 127.44
+    },
+    {
+     "w": "to",
+     "start": 127.44,
+     "end": 127.53
+    },
+    {
+     "w": "think",
+     "start": 127.53,
+     "end": 127.75999999999999
+    },
+    {
+     "w": "about.",
+     "start": 127.75999999999999,
+     "end": 128.2
+    }
+   ],
+   "cues": [],
+   "frame": "media/frames/t119.56.jpg",
+   "stills": [
+    {
+     "set": "test1",
+     "file": "f120.jpg",
+     "t": 120,
+     "url": "media/stills/test1/f120.jpg",
+     "mtime": 1795583103000
+    },
+    {
+     "set": "coo2",
+     "file": "t125.00.jpg",
+     "t": 125,
+     "url": "media/stills/coo2/t125.00.jpg",
+     "mtime": 1795739753000
+    },
+    {
+     "set": "final-review",
+     "file": "f126.jpg",
+     "t": 126,
+     "url": "media/stills/final-review/f126.jpg",
+     "mtime": 1795582163000
+    }
+   ],
+   "clips": []
+  },
+  {
+   "index": 12,
+   "id": "challenge",
+   "text": "You're definitely going to be able to challenge less due to the less stable position the bar is and what's required to keep it there.",
+   "lines": [
+    31,
+    32
+   ],
+   "transcript": [
+    "You're definitely going to be able to challenge less due to the less stable position the bar",
+    "is and what's required to keep it there."
+   ],
+   "start": 128.2,
+   "end": 136.04,
+   "lessonStart": 129.92,
+   "lessonEnd": 137.76,
+   "words": [
+    {
+     "w": "You're",
+     "start": 128.2,
+     "end": 128.64000000000001
+    },
+    {
+     "w": "definitely",
+     "start": 128.64000000000001,
+     "end": 129.38
+    },
+    {
+     "w": "going",
+     "start": 129.38,
+     "end": 129.75
+    },
+    {
+     "w": "to",
+     "start": 129.75,
+     "end": 129.89000000000001
+    },
+    {
+     "w": "be",
+     "start": 129.89000000000001,
+     "end": 130.03
+    },
+    {
+     "w": "able",
+     "start": 130.03,
+     "end": 130.32
+    },
+    {
+     "w": "to",
+     "start": 130.32,
+     "end": 130.8
+    },
+    {
+     "w": "challenge",
+     "start": 130.8,
+     "end": 131.12
+    },
+    {
+     "w": "less",
+     "start": 131.12,
+     "end": 131.41
+    },
+    {
+     "w": "due",
+     "start": 131.41,
+     "end": 131.63
+    },
+    {
+     "w": "to",
+     "start": 131.63,
+     "end": 131.8
+    },
+    {
+     "w": "the",
+     "start": 131.8,
+     "end": 131.99
+    },
+    {
+     "w": "less",
+     "start": 131.99,
+     "end": 132.28
+    },
+    {
+     "w": "stable",
+     "start": 132.28,
+     "end": 132.71
+    },
+    {
+     "w": "position",
+     "start": 132.71,
+     "end": 133.31
+    },
+    {
+     "w": "the",
+     "start": 133.31,
+     "end": 133.53
+    },
+    {
+     "w": "bar",
+     "start": 133.53,
+     "end": 133.84
+    },
+    {
+     "w": "is",
+     "start": 133.84,
+     "end": 133.96
+    },
+    {
+     "w": "and",
+     "start": 133.96,
+     "end": 134.14000000000001
+    },
+    {
+     "w": "what's",
+     "start": 134.14000000000001,
+     "end": 134.51
+    },
+    {
+     "w": "required",
+     "start": 134.51,
+     "end": 135.01
+    },
+    {
+     "w": "to",
+     "start": 135.01,
+     "end": 135.13
+    },
+    {
+     "w": "keep",
+     "start": 135.13,
+     "end": 135.38
+    },
+    {
+     "w": "it",
+     "start": 135.38,
+     "end": 135.5
+    },
+    {
+     "w": "there.",
+     "start": 135.5,
+     "end": 136.04
+    }
+   ],
+   "cues": [],
+   "frame": "media/frames/t128.20.jpg",
+   "stills": [
+    {
+     "set": "stage-full",
+     "file": "f130.jpg",
+     "t": 130,
+     "url": "media/stills/stage-full/f130.jpg",
+     "mtime": 1795536047000
+    }
+   ],
+   "clips": []
+  },
+  {
+   "index": 13,
+   "id": "upright",
+   "text": "You are definitely more in an upright position, but let's take a look at this here that we refer to this as instead of front squat or back squat is where the body is in relation to the bar.",
+   "lines": [
+    33,
+    35
+   ],
+   "transcript": [
+    "You are definitely more in an upright position, but let's take a look at this here that we",
+    "refer to this as instead of front squat or back squat is where the body is in relation",
+    "to the bar."
+   ],
+   "start": 136.04,
+   "end": 149.02,
+   "lessonStart": 137.76,
+   "lessonEnd": 150.74,
+   "words": [
+    {
+     "w": "You",
+     "start": 136.04,
+     "end": 136.3
+    },
+    {
+     "w": "are",
+     "start": 136.3,
+     "end": 136.56
+    },
+    {
+     "w": "definitely",
+     "start": 136.56,
+     "end": 137.45
+    },
+    {
+     "w": "more",
+     "start": 137.45,
+     "end": 137.8
+    },
+    {
+     "w": "in",
+     "start": 137.8,
+     "end": 137.97
+    },
+    {
+     "w": "an",
+     "start": 137.97,
+     "end": 138.54
+    },
+    {
+     "w": "upright",
+     "start": 138.54,
+     "end": 138.76
+    },
+    {
+     "w": "position,",
+     "start": 138.76,
+     "end": 139.64000000000001
+    },
+    {
+     "w": "but",
+     "start": 139.64000000000001,
+     "end": 139.93
+    },
+    {
+     "w": "let's",
+     "start": 139.93,
+     "end": 140.33
+    },
+    {
+     "w": "take",
+     "start": 140.33,
+     "end": 140.68
+    },
+    {
+     "w": "a",
+     "start": 140.68,
+     "end": 140.77
+    },
+    {
+     "w": "look",
+     "start": 140.77,
+     "end": 141.12
+    },
+    {
+     "w": "at",
+     "start": 141.12,
+     "end": 141.29
+    },
+    {
+     "w": "this",
+     "start": 141.29,
+     "end": 141.68
+    },
+    {
+     "w": "here",
+     "start": 141.68,
+     "end": 142.03
+    },
+    {
+     "w": "that",
+     "start": 142.03,
+     "end": 142.42
+    },
+    {
+     "w": "we",
+     "start": 142.42,
+     "end": 142.68
+    },
+    {
+     "w": "refer",
+     "start": 142.68,
+     "end": 143.06
+    },
+    {
+     "w": "to",
+     "start": 143.06,
+     "end": 143.21
+    },
+    {
+     "w": "this",
+     "start": 143.21,
+     "end": 143.51
+    },
+    {
+     "w": "as",
+     "start": 143.51,
+     "end": 143.66
+    },
+    {
+     "w": "instead",
+     "start": 143.66,
+     "end": 144.2
+    },
+    {
+     "w": "of",
+     "start": 144.2,
+     "end": 144.35
+    },
+    {
+     "w": "front",
+     "start": 144.35,
+     "end": 145.11
+    },
+    {
+     "w": "squat",
+     "start": 145.11,
+     "end": 145.18
+    },
+    {
+     "w": "or",
+     "start": 145.18,
+     "end": 145.29
+    },
+    {
+     "w": "back",
+     "start": 145.29,
+     "end": 145.56
+    },
+    {
+     "w": "squat",
+     "start": 145.56,
+     "end": 145.94
+    },
+    {
+     "w": "is",
+     "start": 145.94,
+     "end": 146.1
+    },
+    {
+     "w": "where",
+     "start": 146.1,
+     "end": 146.47
+    },
+    {
+     "w": "the",
+     "start": 146.47,
+     "end": 146.7
+    },
+    {
+     "w": "body",
+     "start": 146.7,
+     "end": 147
+    },
+    {
+     "w": "is",
+     "start": 147,
+     "end": 147.15
+    },
+    {
+     "w": "in",
+     "start": 147.15,
+     "end": 147.3
+    },
+    {
+     "w": "relation",
+     "start": 147.3,
+     "end": 148.02
+    },
+    {
+     "w": "to",
+     "start": 148.02,
+     "end": 148.2
+    },
+    {
+     "w": "the",
+     "start": 148.2,
+     "end": 148.47
+    },
+    {
+     "w": "bar.",
+     "start": 148.47,
+     "end": 149.02
+    }
+   ],
+   "cues": [],
+   "frame": "media/frames/t136.04.jpg",
+   "stills": [
+    {
+     "set": "final-review",
+     "file": "f138.jpg",
+     "t": 138,
+     "url": "media/stills/final-review/f138.jpg",
+     "mtime": 1795582163000
+    },
+    {
+     "set": "sheet",
+     "file": "t138.30.jpg",
+     "t": 138.3,
+     "url": "media/stills/sheet/t138.30.jpg",
+     "mtime": 1795492737000
+    }
+   ],
+   "clips": []
+  },
+  {
+   "index": 14,
+   "id": "behind",
+   "text": "And in this case, the body is behind the bar. You don't have to get technical about that, but that does keep you more vertical.",
+   "lines": [
+    36,
+    37
+   ],
+   "transcript": [
+    "And in this case, the body is behind the bar.",
+    "You don't have to get technical about that, but that does keep you more vertical."
+   ],
+   "start": 149.02,
+   "end": 157.4,
+   "lessonStart": 150.74,
+   "lessonEnd": 159.12,
+   "words": [
+    {
+     "w": "And",
+     "start": 149.02,
+     "end": 149.26
+    },
+    {
+     "w": "in",
+     "start": 149.26,
+     "end": 149.42
+    },
+    {
+     "w": "this",
+     "start": 149.42,
+     "end": 149.74
+    },
+    {
+     "w": "case,",
+     "start": 149.74,
+     "end": 150.22
+    },
+    {
+     "w": "the",
+     "start": 150.22,
+     "end": 150.46
+    },
+    {
+     "w": "body",
+     "start": 150.46,
+     "end": 150.78
+    },
+    {
+     "w": "is",
+     "start": 150.78,
+     "end": 151.42
+    },
+    {
+     "w": "behind",
+     "start": 151.42,
+     "end": 151.62
+    },
+    {
+     "w": "the",
+     "start": 151.62,
+     "end": 151.66
+    },
+    {
+     "w": "bar.",
+     "start": 151.66,
+     "end": 152.16
+    },
+    {
+     "w": "You",
+     "start": 152.16,
+     "end": 152.38
+    },
+    {
+     "w": "don't",
+     "start": 152.38,
+     "end": 152.74
+    },
+    {
+     "w": "have",
+     "start": 152.74,
+     "end": 153.03
+    },
+    {
+     "w": "to",
+     "start": 153.03,
+     "end": 153.18
+    },
+    {
+     "w": "get",
+     "start": 153.18,
+     "end": 153.4
+    },
+    {
+     "w": "technical",
+     "start": 153.4,
+     "end": 154.07
+    },
+    {
+     "w": "about",
+     "start": 154.07,
+     "end": 154.62
+    },
+    {
+     "w": "that,",
+     "start": 154.62,
+     "end": 154.87
+    },
+    {
+     "w": "but",
+     "start": 154.87,
+     "end": 155.09
+    },
+    {
+     "w": "that",
+     "start": 155.09,
+     "end": 155.38
+    },
+    {
+     "w": "does",
+     "start": 155.38,
+     "end": 155.67
+    },
+    {
+     "w": "keep",
+     "start": 155.67,
+     "end": 155.96
+    },
+    {
+     "w": "you",
+     "start": 155.96,
+     "end": 156.18
+    },
+    {
+     "w": "more",
+     "start": 156.18,
+     "end": 156.47
+    },
+    {
+     "w": "vertical.",
+     "start": 156.47,
+     "end": 157.4
+    }
+   ],
+   "cues": [
+    {
+     "kind": "label",
+     "text": "the body is behind the bar"
+    },
+    {
+     "kind": "coo",
+     "text": "Least hip biased"
+    }
+   ],
+   "frame": "media/frames/t149.02.jpg",
+   "stills": [
+    {
+     "set": "final-review",
+     "file": "f150.jpg",
+     "t": 150,
+     "url": "media/stills/final-review/f150.jpg",
+     "mtime": 1795582163000
+    },
+    {
+     "set": "sheet",
+     "file": "t151.30.jpg",
+     "t": 151.3,
+     "url": "media/stills/sheet/t151.30.jpg",
+     "mtime": 1795492737000
+    },
+    {
+     "set": "notes-b",
+     "file": "t152.00.jpg",
+     "t": 152,
+     "url": "media/stills/notes-b/t152.00.jpg",
+     "mtime": 1795575483000
+    }
+   ],
+   "clips": []
+  },
+  {
+   "index": 15,
+   "id": "heels",
+   "text": "And if your proportions and your ankles aren't sufficient, you're going to have to probably elevate the heels or today I should have said relative to this whole elevation of heels. Today's squat shoes do actually come with an elevated heel type setup, but this front squat, I'll just call it that for now, does challenge your thoracic spine to hold the weight more and does tend to emphasize more towards the knee or quadriceps.",
+   "lines": [
+    38,
+    42
+   ],
+   "transcript": [
+    "And if your proportions and your ankles aren't sufficient, you're going to have to probably",
+    "elevate the heels or today I should have said relative to this whole elevation of heels.",
+    "Today's squat shoes do actually come with an elevated heel type setup, but this front",
+    "squat, I'll just call it that for now, does challenge your thoracic spine to hold the",
+    "weight more and does tend to emphasize more towards the knee or quadriceps."
+   ],
+   "start": 157.4,
+   "end": 188.8,
+   "lessonStart": 159.12,
+   "lessonEnd": 190.52,
+   "words": [
+    {
+     "w": "And",
+     "start": 157.4,
+     "end": 157.6
+    },
+    {
+     "w": "if",
+     "start": 157.6,
+     "end": 157.73
+    },
+    {
+     "w": "your",
+     "start": 157.73,
+     "end": 158
+    },
+    {
+     "w": "proportions",
+     "start": 158,
+     "end": 158.74
+    },
+    {
+     "w": "and",
+     "start": 158.74,
+     "end": 158.94
+    },
+    {
+     "w": "your",
+     "start": 158.94,
+     "end": 159.21
+    },
+    {
+     "w": "ankles",
+     "start": 159.21,
+     "end": 159.85
+    },
+    {
+     "w": "aren't",
+     "start": 159.85,
+     "end": 160.01
+    },
+    {
+     "w": "sufficient,",
+     "start": 160.01,
+     "end": 160.82
+    },
+    {
+     "w": "you're",
+     "start": 160.82,
+     "end": 161.21
+    },
+    {
+     "w": "going",
+     "start": 161.21,
+     "end": 161.54
+    },
+    {
+     "w": "to",
+     "start": 161.54,
+     "end": 161.67
+    },
+    {
+     "w": "have",
+     "start": 161.67,
+     "end": 161.99
+    },
+    {
+     "w": "to",
+     "start": 161.99,
+     "end": 162.07
+    },
+    {
+     "w": "probably",
+     "start": 162.07,
+     "end": 162.68
+    },
+    {
+     "w": "elevate",
+     "start": 162.68,
+     "end": 163.26
+    },
+    {
+     "w": "the",
+     "start": 163.26,
+     "end": 163.51
+    },
+    {
+     "w": "heels",
+     "start": 163.51,
+     "end": 163.92
+    },
+    {
+     "w": "or",
+     "start": 163.92,
+     "end": 164.08
+    },
+    {
+     "w": "today",
+     "start": 164.08,
+     "end": 164.49
+    },
+    {
+     "w": "I",
+     "start": 164.49,
+     "end": 165.07
+    },
+    {
+     "w": "should",
+     "start": 165.07,
+     "end": 165.28
+    },
+    {
+     "w": "have",
+     "start": 165.28,
+     "end": 165.4
+    },
+    {
+     "w": "said",
+     "start": 165.4,
+     "end": 165.74
+    },
+    {
+     "w": "relative",
+     "start": 165.74,
+     "end": 166.4
+    },
+    {
+     "w": "to",
+     "start": 166.4,
+     "end": 166.57
+    },
+    {
+     "w": "this",
+     "start": 166.57,
+     "end": 166.89000000000001
+    },
+    {
+     "w": "whole",
+     "start": 166.89000000000001,
+     "end": 167.3
+    },
+    {
+     "w": "elevation",
+     "start": 167.3,
+     "end": 168.05
+    },
+    {
+     "w": "of",
+     "start": 168.05,
+     "end": 168.2
+    },
+    {
+     "w": "heels.",
+     "start": 168.2,
+     "end": 168.94
+    },
+    {
+     "w": "Today's",
+     "start": 168.94,
+     "end": 169.73
+    },
+    {
+     "w": "squat",
+     "start": 169.73,
+     "end": 170.3
+    },
+    {
+     "w": "shoes",
+     "start": 170.3,
+     "end": 170.87
+    },
+    {
+     "w": "do",
+     "start": 170.87,
+     "end": 171.54
+    },
+    {
+     "w": "actually",
+     "start": 171.54,
+     "end": 172
+    },
+    {
+     "w": "come",
+     "start": 172,
+     "end": 172.45
+    },
+    {
+     "w": "with",
+     "start": 172.45,
+     "end": 172.93
+    },
+    {
+     "w": "an",
+     "start": 172.93,
+     "end": 173.12
+    },
+    {
+     "w": "elevated",
+     "start": 173.12,
+     "end": 174.03
+    },
+    {
+     "w": "heel",
+     "start": 174.03,
+     "end": 174.48
+    },
+    {
+     "w": "type",
+     "start": 174.48,
+     "end": 174.94
+    },
+    {
+     "w": "setup,",
+     "start": 174.94,
+     "end": 175.71
+    },
+    {
+     "w": "but",
+     "start": 175.71,
+     "end": 176.06
+    },
+    {
+     "w": "this",
+     "start": 176.06,
+     "end": 176.48
+    },
+    {
+     "w": "front",
+     "start": 176.48,
+     "end": 177.16
+    },
+    {
+     "w": "squat,",
+     "start": 177.16,
+     "end": 177.65
+    },
+    {
+     "w": "I'll",
+     "start": 177.65,
+     "end": 177.93
+    },
+    {
+     "w": "just",
+     "start": 177.93,
+     "end": 178.21
+    },
+    {
+     "w": "call",
+     "start": 178.21,
+     "end": 178.49
+    },
+    {
+     "w": "it",
+     "start": 178.49,
+     "end": 178.63
+    },
+    {
+     "w": "that",
+     "start": 178.63,
+     "end": 178.91
+    },
+    {
+     "w": "for",
+     "start": 178.91,
+     "end": 179.12
+    },
+    {
+     "w": "now,",
+     "start": 179.12,
+     "end": 179.62
+    },
+    {
+     "w": "does",
+     "start": 179.62,
+     "end": 179.77
+    },
+    {
+     "w": "challenge",
+     "start": 179.77,
+     "end": 180.39000000000001
+    },
+    {
+     "w": "your",
+     "start": 180.39000000000001,
+     "end": 180.67
+    },
+    {
+     "w": "thoracic",
+     "start": 180.67,
+     "end": 181.23
+    },
+    {
+     "w": "spine",
+     "start": 181.23,
+     "end": 181.58
+    },
+    {
+     "w": "to",
+     "start": 181.58,
+     "end": 181.75
+    },
+    {
+     "w": "hold",
+     "start": 181.75,
+     "end": 182
+    },
+    {
+     "w": "the",
+     "start": 182,
+     "end": 182.32
+    },
+    {
+     "w": "weight",
+     "start": 182.32,
+     "end": 182.91
+    },
+    {
+     "w": "more",
+     "start": 182.91,
+     "end": 183.3
+    },
+    {
+     "w": "and",
+     "start": 183.3,
+     "end": 183.59
+    },
+    {
+     "w": "does",
+     "start": 183.59,
+     "end": 183.98
+    },
+    {
+     "w": "tend",
+     "start": 183.98,
+     "end": 184.37
+    },
+    {
+     "w": "to",
+     "start": 184.37,
+     "end": 184.92
+    },
+    {
+     "w": "emphasize",
+     "start": 184.92,
+     "end": 185.45
+    },
+    {
+     "w": "more",
+     "start": 185.45,
+     "end": 185.84
+    },
+    {
+     "w": "towards",
+     "start": 185.84,
+     "end": 186.53
+    },
+    {
+     "w": "the",
+     "start": 186.53,
+     "end": 186.82
+    },
+    {
+     "w": "knee",
+     "start": 186.82,
+     "end": 187.21
+    },
+    {
+     "w": "or",
+     "start": 187.21,
+     "end": 187.4
+    },
+    {
+     "w": "quadriceps.",
+     "start": 187.4,
+     "end": 188.8
+    }
+   ],
+   "cues": [
+    {
+     "kind": "coo",
+     "text": "If the goal is to have the knees travel further forwards and bias the quadriceps, artificially increased ankle mobility may be achieved using powerlifting shoes or a wedge"
+    }
+   ],
+   "frame": "media/frames/t157.40.jpg",
+   "stills": [
+    {
+     "set": "test1",
+     "file": "f160.jpg",
+     "t": 160,
+     "url": "media/stills/test1/f160.jpg",
+     "mtime": 1795583103000
+    },
+    {
+     "set": "final-review",
+     "file": "f162.jpg",
+     "t": 162,
+     "url": "media/stills/final-review/f162.jpg",
+     "mtime": 1795582163000
+    },
+    {
+     "set": "coo4",
+     "file": "t165.00.jpg",
+     "t": 165,
+     "url": "media/stills/coo4/t165.00.jpg",
+     "mtime": 1795739853000
+    },
+    {
+     "set": "stage-full",
+     "file": "f170.jpg",
+     "t": 170,
+     "url": "media/stills/stage-full/f170.jpg",
+     "mtime": 1795536047000
+    },
+    {
+     "set": "final-review",
+     "file": "f174.jpg",
+     "t": 174,
+     "url": "media/stills/final-review/f174.jpg",
+     "mtime": 1795582163000
+    },
+    {
+     "set": "notes-a",
+     "file": "t175.00.jpg",
+     "t": 175,
+     "url": "media/stills/notes-a/t175.00.jpg",
+     "mtime": 1795575296000
+    },
+    {
+     "set": "stage-c",
+     "file": "t180.00.jpg",
+     "t": 180,
+     "url": "media/stills/stage-c/t180.00.jpg",
+     "mtime": 1795531169000
+    },
+    {
+     "set": "sheet",
+     "file": "t184.30.jpg",
+     "t": 184.3,
+     "url": "media/stills/sheet/t184.30.jpg",
+     "mtime": 1795492737000
+    },
+    {
+     "set": "coo2",
+     "file": "t186.00.jpg",
+     "t": 186,
+     "url": "media/stills/coo2/t186.00.jpg",
+     "mtime": 1795739753000
+    }
+   ],
+   "clips": []
+  },
+  {
+   "index": 16,
+   "id": "next",
+   "text": "Now, the next thing we're going to talk about is somewhat controversial relative to social media. And that is, and I just have trouble saying the term butt wink, but I'm going to call it that because we all know what it is.",
+   "lines": [
+    43,
+    46
+   ],
+   "transcript": [
+    "Now, the next thing we're going to talk about is somewhat controversial relative to social",
+    "media.",
+    "And that is, and I just have trouble saying the term butt wink, but I'm going to call",
+    "it that because we all know what it is."
+   ],
+   "start": 188.8,
+   "end": 201.36,
+   "lessonStart": 190.52,
+   "lessonEnd": 203.08,
+   "words": [
+    {
+     "w": "Now,",
+     "start": 188.8,
+     "end": 189.19
+    },
+    {
+     "w": "the",
+     "start": 189.19,
+     "end": 189.43
+    },
+    {
+     "w": "next",
+     "start": 189.43,
+     "end": 189.75
+    },
+    {
+     "w": "thing",
+     "start": 189.75,
+     "end": 190.15
+    },
+    {
+     "w": "we're",
+     "start": 190.15,
+     "end": 190.54
+    },
+    {
+     "w": "going",
+     "start": 190.54,
+     "end": 190.94
+    },
+    {
+     "w": "to",
+     "start": 190.94,
+     "end": 191.26
+    },
+    {
+     "w": "talk",
+     "start": 191.26,
+     "end": 191.42
+    },
+    {
+     "w": "about",
+     "start": 191.42,
+     "end": 191.82
+    },
+    {
+     "w": "is",
+     "start": 191.82,
+     "end": 191.98
+    },
+    {
+     "w": "somewhat",
+     "start": 191.98,
+     "end": 192.61
+    },
+    {
+     "w": "controversial",
+     "start": 192.61,
+     "end": 193.64000000000001
+    },
+    {
+     "w": "relative",
+     "start": 193.64000000000001,
+     "end": 194.3
+    },
+    {
+     "w": "to",
+     "start": 194.3,
+     "end": 194.44
+    },
+    {
+     "w": "social",
+     "start": 194.44,
+     "end": 194.96
+    },
+    {
+     "w": "media.",
+     "start": 194.96,
+     "end": 195.96
+    },
+    {
+     "w": "And",
+     "start": 195.96,
+     "end": 196.1
+    },
+    {
+     "w": "that",
+     "start": 196.1,
+     "end": 196.29
+    },
+    {
+     "w": "is,",
+     "start": 196.29,
+     "end": 196.47
+    },
+    {
+     "w": "and",
+     "start": 196.47,
+     "end": 196.61
+    },
+    {
+     "w": "I",
+     "start": 196.61,
+     "end": 196.65
+    },
+    {
+     "w": "just",
+     "start": 196.65,
+     "end": 196.84
+    },
+    {
+     "w": "have",
+     "start": 196.84,
+     "end": 197.03
+    },
+    {
+     "w": "trouble",
+     "start": 197.03,
+     "end": 197.36
+    },
+    {
+     "w": "saying",
+     "start": 197.36,
+     "end": 197.64000000000001
+    },
+    {
+     "w": "the",
+     "start": 197.64000000000001,
+     "end": 197.78
+    },
+    {
+     "w": "term",
+     "start": 197.78,
+     "end": 197.97
+    },
+    {
+     "w": "butt",
+     "start": 197.97,
+     "end": 198.35
+    },
+    {
+     "w": "wink,",
+     "start": 198.35,
+     "end": 198.56
+    },
+    {
+     "w": "but",
+     "start": 198.56,
+     "end": 198.58
+    },
+    {
+     "w": "I'm",
+     "start": 198.58,
+     "end": 198.71
+    },
+    {
+     "w": "going",
+     "start": 198.71,
+     "end": 198.94
+    },
+    {
+     "w": "to",
+     "start": 198.94,
+     "end": 199.03
+    },
+    {
+     "w": "call",
+     "start": 199.03,
+     "end": 199.32
+    },
+    {
+     "w": "it",
+     "start": 199.32,
+     "end": 199.44
+    },
+    {
+     "w": "that",
+     "start": 199.44,
+     "end": 199.68
+    },
+    {
+     "w": "because",
+     "start": 199.68,
+     "end": 200.11
+    },
+    {
+     "w": "we",
+     "start": 200.11,
+     "end": 200.23
+    },
+    {
+     "w": "all",
+     "start": 200.23,
+     "end": 200.41
+    },
+    {
+     "w": "know",
+     "start": 200.41,
+     "end": 200.65
+    },
+    {
+     "w": "what",
+     "start": 200.65,
+     "end": 200.89000000000001
+    },
+    {
+     "w": "it",
+     "start": 200.89000000000001,
+     "end": 201.01
+    },
+    {
+     "w": "is.",
+     "start": 201.01,
+     "end": 201.36
+    }
+   ],
+   "cues": [
+    {
+     "kind": "bullet",
+     "text": "somewhat controversial relative to social media"
+    }
+   ],
+   "frame": "media/frames/t188.80.jpg",
+   "stills": [
+    {
+     "set": "coo4",
+     "file": "t192.00.jpg",
+     "t": 192,
+     "url": "media/stills/coo4/t192.00.jpg",
+     "mtime": 1795739854000
+    },
+    {
+     "set": "tuck-b",
+     "file": "t197.00.jpg",
+     "t": 197,
+     "url": "media/stills/tuck-b/t197.00.jpg",
+     "mtime": 1795579106000
+    },
+    {
+     "set": "final-review",
+     "file": "f198.jpg",
+     "t": 198,
+     "url": "media/stills/final-review/f198.jpg",
+     "mtime": 1795582163000
+    }
+   ],
+   "clips": []
+  },
+  {
+   "index": 17,
+   "id": "posterior",
+   "text": "It is a posterior rotation of the pelvis along with, if you remember from the spine section, the spine will flex, but it's this motion that is something to look at and you may see it immediately in your assessment.",
+   "lines": [
+    47,
+    49
+   ],
+   "transcript": [
+    "It is a posterior rotation of the pelvis along with, if you remember from the spine section,",
+    "the spine will flex, but it's this motion that is something to look at and you may see",
+    "it immediately in your assessment."
+   ],
+   "start": 201.36,
+   "end": 215.44,
+   "lessonStart": 203.08,
+   "lessonEnd": 217.16,
+   "words": [
+    {
+     "w": "It",
+     "start": 201.36,
+     "end": 201.48
+    },
+    {
+     "w": "is",
+     "start": 201.48,
+     "end": 201.6
+    },
+    {
+     "w": "a",
+     "start": 201.6,
+     "end": 201.66
+    },
+    {
+     "w": "posterior",
+     "start": 201.66,
+     "end": 202.21
+    },
+    {
+     "w": "rotation",
+     "start": 202.21,
+     "end": 202.7
+    },
+    {
+     "w": "of",
+     "start": 202.7,
+     "end": 202.82
+    },
+    {
+     "w": "the",
+     "start": 202.82,
+     "end": 203
+    },
+    {
+     "w": "pelvis",
+     "start": 203,
+     "end": 203.36
+    },
+    {
+     "w": "along",
+     "start": 203.36,
+     "end": 203.82
+    },
+    {
+     "w": "with,",
+     "start": 203.82,
+     "end": 204.02
+    },
+    {
+     "w": "if",
+     "start": 204.02,
+     "end": 204.14000000000001
+    },
+    {
+     "w": "you",
+     "start": 204.14000000000001,
+     "end": 204.32
+    },
+    {
+     "w": "remember",
+     "start": 204.32,
+     "end": 204.81
+    },
+    {
+     "w": "from",
+     "start": 204.81,
+     "end": 205.05
+    },
+    {
+     "w": "the",
+     "start": 205.05,
+     "end": 205.25
+    },
+    {
+     "w": "spine",
+     "start": 205.25,
+     "end": 205.53
+    },
+    {
+     "w": "section,",
+     "start": 205.53,
+     "end": 206.2
+    },
+    {
+     "w": "the",
+     "start": 206.2,
+     "end": 206.52
+    },
+    {
+     "w": "spine",
+     "start": 206.52,
+     "end": 207.06
+    },
+    {
+     "w": "will",
+     "start": 207.06,
+     "end": 207.49
+    },
+    {
+     "w": "flex,",
+     "start": 207.49,
+     "end": 208.13
+    },
+    {
+     "w": "but",
+     "start": 208.13,
+     "end": 208.65
+    },
+    {
+     "w": "it's",
+     "start": 208.65,
+     "end": 208.87
+    },
+    {
+     "w": "this",
+     "start": 208.87,
+     "end": 209.3
+    },
+    {
+     "w": "motion",
+     "start": 209.3,
+     "end": 209.95
+    },
+    {
+     "w": "that",
+     "start": 209.95,
+     "end": 210.38
+    },
+    {
+     "w": "is",
+     "start": 210.38,
+     "end": 210.62
+    },
+    {
+     "w": "something",
+     "start": 210.62,
+     "end": 211.56
+    },
+    {
+     "w": "to",
+     "start": 211.56,
+     "end": 211.77
+    },
+    {
+     "w": "look",
+     "start": 211.77,
+     "end": 212.19
+    },
+    {
+     "w": "at",
+     "start": 212.19,
+     "end": 212.45
+    },
+    {
+     "w": "and",
+     "start": 212.45,
+     "end": 212.73
+    },
+    {
+     "w": "you",
+     "start": 212.73,
+     "end": 213.07
+    },
+    {
+     "w": "may",
+     "start": 213.07,
+     "end": 213.48
+    },
+    {
+     "w": "see",
+     "start": 213.48,
+     "end": 213.76
+    },
+    {
+     "w": "it",
+     "start": 213.76,
+     "end": 213.86
+    },
+    {
+     "w": "immediately",
+     "start": 213.86,
+     "end": 214.43
+    },
+    {
+     "w": "in",
+     "start": 214.43,
+     "end": 214.53
+    },
+    {
+     "w": "your",
+     "start": 214.53,
+     "end": 214.74
+    },
+    {
+     "w": "assessment.",
+     "start": 214.74,
+     "end": 215.44
+    }
+   ],
+   "cues": [
+    {
+     "kind": "label",
+     "text": "posterior rotation of the pelvis"
+    },
+    {
+     "kind": "label",
+     "text": "the spine will flex"
+    },
+    {
+     "kind": "bullet",
+     "text": "a posterior rotation of the pelvis"
+    },
+    {
+     "kind": "bullet",
+     "text": "the spine will flex"
+    },
+    {
+     "kind": "bullet",
+     "text": "you may see it immediately in your assessment"
+    }
+   ],
+   "frame": "media/frames/t201.36.jpg",
+   "stills": [
+    {
+     "set": "tuck-b",
+     "file": "t201.50.jpg",
+     "t": 201.5,
+     "url": "media/stills/tuck-b/t201.50.jpg",
+     "mtime": 1795579106000
+    },
+    {
+     "set": "tuck-a",
+     "file": "t203.20.jpg",
+     "t": 203.2,
+     "url": "media/stills/tuck-a/t203.20.jpg",
+     "mtime": 1795578942000
+    },
+    {
+     "set": "sheet",
+     "file": "t203.30.jpg",
+     "t": 203.3,
+     "url": "media/stills/sheet/t203.30.jpg",
+     "mtime": 1795492737000
+    },
+    {
+     "set": "tuck-c",
+     "file": "t203.50.jpg",
+     "t": 203.5,
+     "url": "media/stills/tuck-c/t203.50.jpg",
+     "mtime": 1795579140000
+    },
+    {
+     "set": "test1",
+     "file": "f205.jpg",
+     "t": 205,
+     "url": "media/stills/test1/f205.jpg",
+     "mtime": 1795583103000
+    },
+    {
+     "set": "coo2",
+     "file": "t210.00.jpg",
+     "t": 210,
+     "url": "media/stills/coo2/t210.00.jpg",
+     "mtime": 1795739755000
+    },
+    {
+     "set": "coo2",
+     "file": "t211.50.jpg",
+     "t": 211.5,
+     "url": "media/stills/coo2/t211.50.jpg",
+     "mtime": 1795739755000
+    },
+    {
+     "set": "notes-b",
+     "file": "t212.00.jpg",
+     "t": 212,
+     "url": "media/stills/notes-b/t212.00.jpg",
+     "mtime": 1795575483000
+    },
+    {
+     "set": "stage-full",
+     "file": "f215.jpg",
+     "t": 215,
+     "url": "media/stills/stage-full/f215.jpg",
+     "mtime": 1795536047000
+    }
+   ],
+   "clips": []
+  },
+  {
+   "index": 18,
+   "id": "order",
+   "text": "That might be one of the things you need to look at and you decide which order you're going to work with things.",
+   "lines": [
+    50,
+    51
+   ],
+   "transcript": [
+    "That might be one of the things you need to look at and you decide which order you're",
+    "going to work with things."
+   ],
+   "start": 215.44,
+   "end": 221.48,
+   "lessonStart": 217.16,
+   "lessonEnd": 223.2,
+   "words": [
+    {
+     "w": "That",
+     "start": 215.44,
+     "end": 215.67
+    },
+    {
+     "w": "might",
+     "start": 215.67,
+     "end": 215.96
+    },
+    {
+     "w": "be",
+     "start": 215.96,
+     "end": 216.07
+    },
+    {
+     "w": "one",
+     "start": 216.07,
+     "end": 216.24
+    },
+    {
+     "w": "of",
+     "start": 216.24,
+     "end": 216.35
+    },
+    {
+     "w": "the",
+     "start": 216.35,
+     "end": 216.52
+    },
+    {
+     "w": "things",
+     "start": 216.52,
+     "end": 216.87
+    },
+    {
+     "w": "you",
+     "start": 216.87,
+     "end": 217.04
+    },
+    {
+     "w": "need",
+     "start": 217.04,
+     "end": 217.27
+    },
+    {
+     "w": "to",
+     "start": 217.27,
+     "end": 217.38
+    },
+    {
+     "w": "look",
+     "start": 217.38,
+     "end": 217.61
+    },
+    {
+     "w": "at",
+     "start": 217.61,
+     "end": 217.89000000000001
+    },
+    {
+     "w": "and",
+     "start": 217.89000000000001,
+     "end": 218.04
+    },
+    {
+     "w": "you",
+     "start": 218.04,
+     "end": 218.06
+    },
+    {
+     "w": "decide",
+     "start": 218.06,
+     "end": 218.41
+    },
+    {
+     "w": "which",
+     "start": 218.41,
+     "end": 218.7
+    },
+    {
+     "w": "order",
+     "start": 218.7,
+     "end": 219.04
+    },
+    {
+     "w": "you're",
+     "start": 219.04,
+     "end": 219.48
+    },
+    {
+     "w": "going",
+     "start": 219.48,
+     "end": 219.89000000000001
+    },
+    {
+     "w": "to",
+     "start": 219.89000000000001,
+     "end": 220.05
+    },
+    {
+     "w": "work",
+     "start": 220.05,
+     "end": 220.38
+    },
+    {
+     "w": "with",
+     "start": 220.38,
+     "end": 220.71
+    },
+    {
+     "w": "things.",
+     "start": 220.71,
+     "end": 221.48
+    }
+   ],
+   "cues": [],
+   "frame": "media/frames/t215.44.jpg",
+   "stills": [],
+   "clips": []
+  },
+  {
+   "index": 19,
+   "id": "most",
+   "text": "But most people, not all, when they squat down and depending on their structure and other, whatever's potentially causing this, you may see some rotation.",
+   "lines": [
+    52,
+    53
+   ],
+   "transcript": [
+    "But most people, not all, when they squat down and depending on their structure and",
+    "other, whatever's potentially causing this, you may see some rotation."
+   ],
+   "start": 221.48,
+   "end": 233.6,
+   "lessonStart": 223.2,
+   "lessonEnd": 235.32,
+   "words": [
+    {
+     "w": "But",
+     "start": 221.48,
+     "end": 221.69
+    },
+    {
+     "w": "most",
+     "start": 221.69,
+     "end": 221.98
+    },
+    {
+     "w": "people,",
+     "start": 221.98,
+     "end": 222.55
+    },
+    {
+     "w": "not",
+     "start": 222.55,
+     "end": 222.76
+    },
+    {
+     "w": "all,",
+     "start": 222.76,
+     "end": 223.11
+    },
+    {
+     "w": "when",
+     "start": 223.11,
+     "end": 223.4
+    },
+    {
+     "w": "they",
+     "start": 223.4,
+     "end": 223.94
+    },
+    {
+     "w": "squat",
+     "start": 223.94,
+     "end": 224.09
+    },
+    {
+     "w": "down",
+     "start": 224.09,
+     "end": 224.34
+    },
+    {
+     "w": "and",
+     "start": 224.34,
+     "end": 224.55
+    },
+    {
+     "w": "depending",
+     "start": 224.55,
+     "end": 225.2
+    },
+    {
+     "w": "on",
+     "start": 225.2,
+     "end": 225.37
+    },
+    {
+     "w": "their",
+     "start": 225.37,
+     "end": 225.7
+    },
+    {
+     "w": "structure",
+     "start": 225.7,
+     "end": 226.35
+    },
+    {
+     "w": "and",
+     "start": 226.35,
+     "end": 226.68
+    },
+    {
+     "w": "other,",
+     "start": 226.68,
+     "end": 227.42
+    },
+    {
+     "w": "whatever's",
+     "start": 227.42,
+     "end": 229.14000000000001
+    },
+    {
+     "w": "potentially",
+     "start": 229.14000000000001,
+     "end": 229.65
+    },
+    {
+     "w": "causing",
+     "start": 229.65,
+     "end": 230.39000000000001
+    },
+    {
+     "w": "this,",
+     "start": 230.39000000000001,
+     "end": 231.1
+    },
+    {
+     "w": "you",
+     "start": 231.1,
+     "end": 231.33
+    },
+    {
+     "w": "may",
+     "start": 231.33,
+     "end": 231.64000000000001
+    },
+    {
+     "w": "see",
+     "start": 231.64000000000001,
+     "end": 231.94
+    },
+    {
+     "w": "some",
+     "start": 231.94,
+     "end": 232.37
+    },
+    {
+     "w": "rotation.",
+     "start": 232.37,
+     "end": 233.6
+    }
+   ],
+   "cues": [
+    {
+     "kind": "label",
+     "text": "you may see some rotation"
+    },
+    {
+     "kind": "bullet",
+     "text": "you may see some rotation"
+    }
+   ],
+   "frame": "media/frames/t221.48.jpg",
+   "stills": [
+    {
+     "set": "final-a",
+     "file": "t222.00.jpg",
+     "t": 222,
+     "url": "media/stills/final-a/t222.00.jpg",
+     "mtime": 1795582216000
+    },
+    {
+     "set": "final-a",
+     "file": "t226.00.jpg",
+     "t": 226,
+     "url": "media/stills/final-a/t226.00.jpg",
+     "mtime": 1795582216000
+    }
+   ],
+   "clips": []
+  },
+  {
+   "index": 20,
+   "id": "concerned",
+   "text": "And that should be something you should be, I'm going to use the word concerned. I don't mean you need to sound off a fire alarm, but it's something you need to think about because what's happening is as they go down, as the pelvis rotate, the spine's going into flexion, but you're now loaded and the spine going into flexion under load is not a long-term favorable thing.",
+   "lines": [
+    54,
+    58
+   ],
+   "transcript": [
+    "And that should be something you should be, I'm going to use the word concerned.",
+    "I don't mean you need to sound off a fire alarm, but it's something you need to think",
+    "about because what's happening is as they go down, as the pelvis rotate, the spine's",
+    "going into flexion, but you're now loaded and the spine going into flexion under load",
+    "is not a long-term favorable thing."
+   ],
+   "start": 233.6,
+   "end": 257.36,
+   "lessonStart": 235.32,
+   "lessonEnd": 259.08,
+   "words": [
+    {
+     "w": "And",
+     "start": 233.6,
+     "end": 233.79
+    },
+    {
+     "w": "that",
+     "start": 233.79,
+     "end": 234.04
+    },
+    {
+     "w": "should",
+     "start": 234.04,
+     "end": 234.42
+    },
+    {
+     "w": "be",
+     "start": 234.42,
+     "end": 234.55
+    },
+    {
+     "w": "something",
+     "start": 234.55,
+     "end": 235.13
+    },
+    {
+     "w": "you",
+     "start": 235.13,
+     "end": 235.32
+    },
+    {
+     "w": "should",
+     "start": 235.32,
+     "end": 235.7
+    },
+    {
+     "w": "be,",
+     "start": 235.7,
+     "end": 236.01
+    },
+    {
+     "w": "I'm",
+     "start": 236.01,
+     "end": 236.21
+    },
+    {
+     "w": "going",
+     "start": 236.21,
+     "end": 236.45
+    },
+    {
+     "w": "to",
+     "start": 236.45,
+     "end": 236.58
+    },
+    {
+     "w": "use",
+     "start": 236.58,
+     "end": 236.77
+    },
+    {
+     "w": "the",
+     "start": 236.77,
+     "end": 236.96
+    },
+    {
+     "w": "word",
+     "start": 236.96,
+     "end": 237.21
+    },
+    {
+     "w": "concerned.",
+     "start": 237.21,
+     "end": 238.08
+    },
+    {
+     "w": "I",
+     "start": 238.08,
+     "end": 238.16
+    },
+    {
+     "w": "don't",
+     "start": 238.16,
+     "end": 238.56
+    },
+    {
+     "w": "mean",
+     "start": 238.56,
+     "end": 238.88
+    },
+    {
+     "w": "you",
+     "start": 238.88,
+     "end": 239.12
+    },
+    {
+     "w": "need",
+     "start": 239.12,
+     "end": 239.44
+    },
+    {
+     "w": "to",
+     "start": 239.44,
+     "end": 239.6
+    },
+    {
+     "w": "sound",
+     "start": 239.6,
+     "end": 240
+    },
+    {
+     "w": "off",
+     "start": 240,
+     "end": 240.24
+    },
+    {
+     "w": "a",
+     "start": 240.24,
+     "end": 240.54
+    },
+    {
+     "w": "fire",
+     "start": 240.54,
+     "end": 240.69
+    },
+    {
+     "w": "alarm,",
+     "start": 240.69,
+     "end": 241.2
+    },
+    {
+     "w": "but",
+     "start": 241.2,
+     "end": 241.44
+    },
+    {
+     "w": "it's",
+     "start": 241.44,
+     "end": 241.76
+    },
+    {
+     "w": "something",
+     "start": 241.76,
+     "end": 242.5
+    },
+    {
+     "w": "you",
+     "start": 242.5,
+     "end": 242.72
+    },
+    {
+     "w": "need",
+     "start": 242.72,
+     "end": 243.04
+    },
+    {
+     "w": "to",
+     "start": 243.04,
+     "end": 243.2
+    },
+    {
+     "w": "think",
+     "start": 243.2,
+     "end": 243.64000000000001
+    },
+    {
+     "w": "about",
+     "start": 243.64000000000001,
+     "end": 243.99
+    },
+    {
+     "w": "because",
+     "start": 243.99,
+     "end": 244.48
+    },
+    {
+     "w": "what's",
+     "start": 244.48,
+     "end": 244.9
+    },
+    {
+     "w": "happening",
+     "start": 244.9,
+     "end": 245.54
+    },
+    {
+     "w": "is",
+     "start": 245.54,
+     "end": 245.68
+    },
+    {
+     "w": "as",
+     "start": 245.68,
+     "end": 246.09
+    },
+    {
+     "w": "they",
+     "start": 246.09,
+     "end": 246.24
+    },
+    {
+     "w": "go",
+     "start": 246.24,
+     "end": 246.25
+    },
+    {
+     "w": "down,",
+     "start": 246.25,
+     "end": 246.66
+    },
+    {
+     "w": "as",
+     "start": 246.66,
+     "end": 246.8
+    },
+    {
+     "w": "the",
+     "start": 246.8,
+     "end": 247.02
+    },
+    {
+     "w": "pelvis",
+     "start": 247.02,
+     "end": 247.43
+    },
+    {
+     "w": "rotate,",
+     "start": 247.43,
+     "end": 248.06
+    },
+    {
+     "w": "the",
+     "start": 248.06,
+     "end": 248.23
+    },
+    {
+     "w": "spine's",
+     "start": 248.23,
+     "end": 248.68
+    },
+    {
+     "w": "going",
+     "start": 248.68,
+     "end": 249.04
+    },
+    {
+     "w": "into",
+     "start": 249.04,
+     "end": 249.32
+    },
+    {
+     "w": "flexion,",
+     "start": 249.32,
+     "end": 249.95
+    },
+    {
+     "w": "but",
+     "start": 249.95,
+     "end": 250.16
+    },
+    {
+     "w": "you're",
+     "start": 250.16,
+     "end": 250.58
+    },
+    {
+     "w": "now",
+     "start": 250.58,
+     "end": 251.14000000000001
+    },
+    {
+     "w": "loaded",
+     "start": 251.14000000000001,
+     "end": 251.29
+    },
+    {
+     "w": "and",
+     "start": 251.29,
+     "end": 251.43
+    },
+    {
+     "w": "the",
+     "start": 251.43,
+     "end": 251.64000000000001
+    },
+    {
+     "w": "spine",
+     "start": 251.64000000000001,
+     "end": 252.03
+    },
+    {
+     "w": "going",
+     "start": 252.03,
+     "end": 252.36
+    },
+    {
+     "w": "into",
+     "start": 252.36,
+     "end": 252.67
+    },
+    {
+     "w": "flexion",
+     "start": 252.67,
+     "end": 253.13
+    },
+    {
+     "w": "under",
+     "start": 253.13,
+     "end": 253.49
+    },
+    {
+     "w": "load",
+     "start": 253.49,
+     "end": 253.88
+    },
+    {
+     "w": "is",
+     "start": 253.88,
+     "end": 254.09
+    },
+    {
+     "w": "not",
+     "start": 254.09,
+     "end": 254.41
+    },
+    {
+     "w": "a",
+     "start": 254.41,
+     "end": 254.51000000000002
+    },
+    {
+     "w": "long-term",
+     "start": 254.51000000000002,
+     "end": 256.34000000000003
+    },
+    {
+     "w": "favorable",
+     "start": 256.34000000000003,
+     "end": 256.49
+    },
+    {
+     "w": "thing.",
+     "start": 256.49,
+     "end": 257.36
+    }
+   ],
+   "cues": [
+    {
+     "kind": "label",
+     "text": "as the pelvis rotate"
+    },
+    {
+     "kind": "label",
+     "text": "the spine's going into flexion"
+    },
+    {
+     "kind": "label",
+     "text": "you're now loaded"
+    },
+    {
+     "kind": "bullet",
+     "text": "as the pelvis rotate, the spine's going into flexion"
+    },
+    {
+     "kind": "bullet",
+     "text": "the spine going into flexion under load is not a long-term favorable thing"
+    }
+   ],
+   "frame": "media/frames/t233.60.jpg",
+   "stills": [
+    {
+     "set": "final-review",
+     "file": "f234.jpg",
+     "t": 234,
+     "url": "media/stills/final-review/f234.jpg",
+     "mtime": 1795582164000
+    },
+    {
+     "set": "stage-c",
+     "file": "t240.00.jpg",
+     "t": 240,
+     "url": "media/stills/stage-c/t240.00.jpg",
+     "mtime": 1795531170000
+    },
+    {
+     "set": "final-review",
+     "file": "f246.jpg",
+     "t": 246,
+     "url": "media/stills/final-review/f246.jpg",
+     "mtime": 1795582164000
+    },
+    {
+     "set": "tuck-c",
+     "file": "t250.00.jpg",
+     "t": 250,
+     "url": "media/stills/tuck-c/t250.00.jpg",
+     "mtime": 1795579140000
+    },
+    {
+     "set": "sheet",
+     "file": "t250.30.jpg",
+     "t": 250.3,
+     "url": "media/stills/sheet/t250.30.jpg",
+     "mtime": 1795492737000
+    },
+    {
+     "set": "coo5",
+     "file": "t252.00.jpg",
+     "t": 252,
+     "url": "media/stills/coo5/t252.00.jpg",
+     "mtime": 1795739902000
+    },
+    {
+     "set": "coo2",
+     "file": "t255.00.jpg",
+     "t": 255,
+     "url": "media/stills/coo2/t255.00.jpg",
+     "mtime": 1795739756000
+    },
+    {
+     "set": "coo5",
+     "file": "t256.00.jpg",
+     "t": 256,
+     "url": "media/stills/coo5/t256.00.jpg",
+     "mtime": 1795739902000
+    }
+   ],
+   "clips": []
+  },
+  {
+   "index": 21,
+   "id": "looks",
+   "text": "So let's just take a couple of quick looks here. These are all off the internet and it took me a while to begin to recognize it, but you can clearly see the spine going from a good neutral position in the start, good neutral position and right about there, they begin to lose it and you can see the spine going into a flex position.",
+   "lines": [
+    59,
+    63
+   ],
+   "transcript": [
+    "So let's just take a couple of quick looks here.",
+    "These are all off the internet and it took me a while to begin to recognize it, but you",
+    "can clearly see the spine going from a good neutral position in the start, good neutral",
+    "position and right about there, they begin to lose it and you can see the spine going",
+    "into a flex position."
+   ],
+   "start": 257.36,
+   "end": 275.96000000000004,
+   "lessonStart": 259.08,
+   "lessonEnd": 277.68,
+   "words": [
+    {
+     "w": "So",
+     "start": 257.36,
+     "end": 257.45000000000005
+    },
+    {
+     "w": "let's",
+     "start": 257.45000000000005,
+     "end": 257.68
+    },
+    {
+     "w": "just",
+     "start": 257.68,
+     "end": 257.87
+    },
+    {
+     "w": "take",
+     "start": 257.87,
+     "end": 258.06
+    },
+    {
+     "w": "a",
+     "start": 258.06,
+     "end": 258.11
+    },
+    {
+     "w": "couple",
+     "start": 258.11,
+     "end": 258.40000000000003
+    },
+    {
+     "w": "of",
+     "start": 258.40000000000003,
+     "end": 258.49
+    },
+    {
+     "w": "quick",
+     "start": 258.49,
+     "end": 258.73
+    },
+    {
+     "w": "looks",
+     "start": 258.73,
+     "end": 258.97
+    },
+    {
+     "w": "here.",
+     "start": 258.97,
+     "end": 259.40000000000003
+    },
+    {
+     "w": "These",
+     "start": 259.40000000000003,
+     "end": 259.68
+    },
+    {
+     "w": "are",
+     "start": 259.68,
+     "end": 259.84000000000003
+    },
+    {
+     "w": "all",
+     "start": 259.84000000000003,
+     "end": 260.00000000000006
+    },
+    {
+     "w": "off",
+     "start": 260.00000000000006,
+     "end": 260.16
+    },
+    {
+     "w": "the",
+     "start": 260.16,
+     "end": 260.32000000000005
+    },
+    {
+     "w": "internet",
+     "start": 260.32000000000005,
+     "end": 260.77000000000004
+    },
+    {
+     "w": "and",
+     "start": 260.77000000000004,
+     "end": 260.93
+    },
+    {
+     "w": "it",
+     "start": 260.93,
+     "end": 261.04
+    },
+    {
+     "w": "took",
+     "start": 261.04,
+     "end": 261.26000000000005
+    },
+    {
+     "w": "me",
+     "start": 261.26000000000005,
+     "end": 261.37
+    },
+    {
+     "w": "a",
+     "start": 261.37,
+     "end": 261.42
+    },
+    {
+     "w": "while",
+     "start": 261.42,
+     "end": 261.81
+    },
+    {
+     "w": "to",
+     "start": 261.81,
+     "end": 262.00000000000006
+    },
+    {
+     "w": "begin",
+     "start": 262.00000000000006,
+     "end": 262.09000000000003
+    },
+    {
+     "w": "to",
+     "start": 262.09000000000003,
+     "end": 262.20000000000005
+    },
+    {
+     "w": "recognize",
+     "start": 262.20000000000005,
+     "end": 262.70000000000005
+    },
+    {
+     "w": "it,",
+     "start": 262.70000000000005,
+     "end": 262.92
+    },
+    {
+     "w": "but",
+     "start": 262.92,
+     "end": 263.08000000000004
+    },
+    {
+     "w": "you",
+     "start": 263.08000000000004,
+     "end": 263.36
+    },
+    {
+     "w": "can",
+     "start": 263.36,
+     "end": 263.57000000000005
+    },
+    {
+     "w": "clearly",
+     "start": 263.57000000000005,
+     "end": 264.07000000000005
+    },
+    {
+     "w": "see",
+     "start": 264.07000000000005,
+     "end": 264.28000000000003
+    },
+    {
+     "w": "the",
+     "start": 264.28000000000003,
+     "end": 264.49
+    },
+    {
+     "w": "spine",
+     "start": 264.49,
+     "end": 264.84000000000003
+    },
+    {
+     "w": "going",
+     "start": 264.84000000000003,
+     "end": 265.19000000000005
+    },
+    {
+     "w": "from",
+     "start": 265.19000000000005,
+     "end": 265.47
+    },
+    {
+     "w": "a",
+     "start": 265.47,
+     "end": 265.81
+    },
+    {
+     "w": "good",
+     "start": 265.81,
+     "end": 265.96000000000004
+    },
+    {
+     "w": "neutral",
+     "start": 265.96000000000004,
+     "end": 266.32000000000005
+    },
+    {
+     "w": "position",
+     "start": 266.32000000000005,
+     "end": 266.89000000000004
+    },
+    {
+     "w": "in",
+     "start": 266.89000000000004,
+     "end": 267.03000000000003
+    },
+    {
+     "w": "the",
+     "start": 267.03000000000003,
+     "end": 267.25000000000006
+    },
+    {
+     "w": "start,",
+     "start": 267.25000000000006,
+     "end": 267.78000000000003
+    },
+    {
+     "w": "good",
+     "start": 267.78000000000003,
+     "end": 268.01000000000005
+    },
+    {
+     "w": "neutral",
+     "start": 268.01000000000005,
+     "end": 268.6
+    },
+    {
+     "w": "position",
+     "start": 268.6,
+     "end": 269.20000000000005
+    },
+    {
+     "w": "and",
+     "start": 269.20000000000005,
+     "end": 269.42
+    },
+    {
+     "w": "right",
+     "start": 269.42,
+     "end": 269.79
+    },
+    {
+     "w": "about",
+     "start": 269.79,
+     "end": 270.16
+    },
+    {
+     "w": "there,",
+     "start": 270.16,
+     "end": 270.98
+    },
+    {
+     "w": "they",
+     "start": 270.98,
+     "end": 271.20000000000005
+    },
+    {
+     "w": "begin",
+     "start": 271.20000000000005,
+     "end": 271.35
+    },
+    {
+     "w": "to",
+     "start": 271.35,
+     "end": 271.51000000000005
+    },
+    {
+     "w": "lose",
+     "start": 271.51000000000005,
+     "end": 271.81
+    },
+    {
+     "w": "it",
+     "start": 271.81,
+     "end": 271.95000000000005
+    },
+    {
+     "w": "and",
+     "start": 271.95000000000005,
+     "end": 272.20000000000005
+    },
+    {
+     "w": "you",
+     "start": 272.20000000000005,
+     "end": 272.39000000000004
+    },
+    {
+     "w": "can",
+     "start": 272.39000000000004,
+     "end": 272.61
+    },
+    {
+     "w": "see",
+     "start": 272.61,
+     "end": 272.85
+    },
+    {
+     "w": "the",
+     "start": 272.85,
+     "end": 273.05
+    },
+    {
+     "w": "spine",
+     "start": 273.05,
+     "end": 273.42
+    },
+    {
+     "w": "going",
+     "start": 273.42,
+     "end": 273.92
+    },
+    {
+     "w": "into",
+     "start": 273.92,
+     "end": 274.32000000000005
+    },
+    {
+     "w": "a",
+     "start": 274.32000000000005,
+     "end": 274.42
+    },
+    {
+     "w": "flex",
+     "start": 274.42,
+     "end": 274.82000000000005
+    },
+    {
+     "w": "position.",
+     "start": 274.82000000000005,
+     "end": 275.96000000000004
+    }
+   ],
+   "cues": [
+    {
+     "kind": "label",
+     "text": "a good neutral position"
+    },
+    {
+     "kind": "label",
+     "text": "they begin to lose it"
+    },
+    {
+     "kind": "bullet",
+     "text": "a good neutral position in the start"
+    },
+    {
+     "kind": "bullet",
+     "text": "they begin to lose it"
+    },
+    {
+     "kind": "bullet",
+     "text": "the spine going into a flex position"
+    }
+   ],
+   "frame": "media/frames/t257.36.jpg",
+   "stills": [
+    {
+     "set": "final-a",
+     "file": "t258.00.jpg",
+     "t": 258,
+     "url": "media/stills/final-a/t258.00.jpg",
+     "mtime": 1795582216000
+    },
+    {
+     "set": "stage-full",
+     "file": "f260.jpg",
+     "t": 260,
+     "url": "media/stills/stage-full/f260.jpg",
+     "mtime": 1795536047000
+    },
+    {
+     "set": "test1",
+     "file": "f262.jpg",
+     "t": 262,
+     "url": "media/stills/test1/f262.jpg",
+     "mtime": 1795583103000
+    },
+    {
+     "set": "final-review",
+     "file": "f270.jpg",
+     "t": 270,
+     "url": "media/stills/final-review/f270.jpg",
+     "mtime": 1795582164000
+    },
+    {
+     "set": "coo4",
+     "file": "t272.00.jpg",
+     "t": 272,
+     "url": "media/stills/coo4/t272.00.jpg",
+     "mtime": 1795739855000
+    }
+   ],
+   "clips": []
+  },
+  {
+   "index": 22,
+   "id": "another",
+   "text": "See another example here, keeping a good position and there it is. Boom. Now he's exaggerating, but again, just so you can visually see what we're looking for.",
+   "lines": [
+    64,
+    66
+   ],
+   "transcript": [
+    "See another example here, keeping a good position and there it is.",
+    "Boom.",
+    "Now he's exaggerating, but again, just so you can visually see what we're looking for."
+   ],
+   "start": 275.96000000000004,
+   "end": 290.44000000000005,
+   "lessonStart": 277.68,
+   "lessonEnd": 292.16,
+   "words": [
+    {
+     "w": "See",
+     "start": 275.96000000000004,
+     "end": 276.43
+    },
+    {
+     "w": "another",
+     "start": 276.43,
+     "end": 278.42
+    },
+    {
+     "w": "example",
+     "start": 278.42,
+     "end": 278.61
+    },
+    {
+     "w": "here,",
+     "start": 278.61,
+     "end": 279.55
+    },
+    {
+     "w": "keeping",
+     "start": 279.55,
+     "end": 280.63000000000005
+    },
+    {
+     "w": "a",
+     "start": 280.63000000000005,
+     "end": 280.78000000000003
+    },
+    {
+     "w": "good",
+     "start": 280.78000000000003,
+     "end": 281.49
+    },
+    {
+     "w": "position",
+     "start": 281.49,
+     "end": 282.65000000000003
+    },
+    {
+     "w": "and",
+     "start": 282.65000000000003,
+     "end": 283.14000000000004
+    },
+    {
+     "w": "there",
+     "start": 283.14000000000004,
+     "end": 283.89000000000004
+    },
+    {
+     "w": "it",
+     "start": 283.89000000000004,
+     "end": 284.33000000000004
+    },
+    {
+     "w": "is.",
+     "start": 284.33000000000004,
+     "end": 285.08000000000004
+    },
+    {
+     "w": "Boom.",
+     "start": 285.08000000000004,
+     "end": 286.08000000000004
+    },
+    {
+     "w": "Now",
+     "start": 286.08000000000004,
+     "end": 286.24
+    },
+    {
+     "w": "he's",
+     "start": 286.24,
+     "end": 286.44000000000005
+    },
+    {
+     "w": "exaggerating,",
+     "start": 286.44000000000005,
+     "end": 287.18
+    },
+    {
+     "w": "but",
+     "start": 287.18,
+     "end": 287.34000000000003
+    },
+    {
+     "w": "again,",
+     "start": 287.34000000000003,
+     "end": 287.71000000000004
+    },
+    {
+     "w": "just",
+     "start": 287.71000000000004,
+     "end": 287.92
+    },
+    {
+     "w": "so",
+     "start": 287.92,
+     "end": 288.02000000000004
+    },
+    {
+     "w": "you",
+     "start": 288.02000000000004,
+     "end": 288.18
+    },
+    {
+     "w": "can",
+     "start": 288.18,
+     "end": 288.68
+    },
+    {
+     "w": "visually",
+     "start": 288.68,
+     "end": 288.77000000000004
+    },
+    {
+     "w": "see",
+     "start": 288.77000000000004,
+     "end": 288.93
+    },
+    {
+     "w": "what",
+     "start": 288.93,
+     "end": 289.14000000000004
+    },
+    {
+     "w": "we're",
+     "start": 289.14000000000004,
+     "end": 289.43
+    },
+    {
+     "w": "looking",
+     "start": 289.43,
+     "end": 289.88000000000005
+    },
+    {
+     "w": "for.",
+     "start": 289.88000000000005,
+     "end": 290.44000000000005
+    }
+   ],
+   "cues": [
+    {
+     "kind": "label",
+     "text": "he's exaggerating"
+    }
+   ],
+   "frame": "media/frames/t275.96.jpg",
+   "stills": [
+    {
+     "set": "final-review",
+     "file": "f282.jpg",
+     "t": 282,
+     "url": "media/stills/final-review/f282.jpg",
+     "mtime": 1795582164000
+    },
+    {
+     "set": "tuck-b",
+     "file": "t282.90.jpg",
+     "t": 282.9,
+     "url": "media/stills/tuck-b/t282.90.jpg",
+     "mtime": 1795579106000
+    },
+    {
+     "set": "tuck-a",
+     "file": "t284.50.jpg",
+     "t": 284.5,
+     "url": "media/stills/tuck-a/t284.50.jpg",
+     "mtime": 1795578942000
+    },
+    {
+     "set": "tuck-b",
+     "file": "t284.60.jpg",
+     "t": 284.6,
+     "url": "media/stills/tuck-b/t284.60.jpg",
+     "mtime": 1795579107000
+    },
+    {
+     "set": "coo2",
+     "file": "t285.00.jpg",
+     "t": 285,
+     "url": "media/stills/coo2/t285.00.jpg",
+     "mtime": 1795739757000
+    },
+    {
+     "set": "sheet",
+     "file": "t285.30.jpg",
+     "t": 285.3,
+     "url": "media/stills/sheet/t285.30.jpg",
+     "mtime": 1795492737000
+    },
+    {
+     "set": "tuck-a",
+     "file": "t285.50.jpg",
+     "t": 285.5,
+     "url": "media/stills/tuck-a/t285.50.jpg",
+     "mtime": 1795578943000
+    },
+    {
+     "set": "tuck-d",
+     "file": "t285.60.jpg",
+     "t": 285.6,
+     "url": "media/stills/tuck-d/t285.60.jpg",
+     "mtime": 1795579161000
+    }
+   ],
+   "clips": []
+  },
+  {
+   "index": 23,
+   "id": "judgment",
+   "text": "And this again takes a judgment because you may have some people who are starting with maybe a slightly more extended spine and then you begin to see the rotation, but they're not getting away from neutral versus starting in a neutral spine and maybe the rotation and flexion of the spine being a little bit more excessive, taking them into a loaded flexed spine position.",
+   "lines": [
+    67,
+    71
+   ],
+   "transcript": [
+    "And this again takes a judgment because you may have some people who are starting with",
+    "maybe a slightly more extended spine and then you begin to see the rotation, but they're",
+    "not getting away from neutral versus starting in a neutral spine and maybe the rotation",
+    "and flexion of the spine being a little bit more excessive, taking them into a loaded",
+    "flexed spine position."
+   ],
+   "start": 290.44000000000005,
+   "end": 313.04,
+   "lessonStart": 292.16,
+   "lessonEnd": 314.76,
+   "words": [
+    {
+     "w": "And",
+     "start": 290.44000000000005,
+     "end": 290.63000000000005
+    },
+    {
+     "w": "this",
+     "start": 290.63000000000005,
+     "end": 290.88000000000005
+    },
+    {
+     "w": "again",
+     "start": 290.88000000000005,
+     "end": 291.20000000000005
+    },
+    {
+     "w": "takes",
+     "start": 291.20000000000005,
+     "end": 291.52000000000004
+    },
+    {
+     "w": "a",
+     "start": 291.52000000000004,
+     "end": 291.58000000000004
+    },
+    {
+     "w": "judgment",
+     "start": 291.58000000000004,
+     "end": 292.09000000000003
+    },
+    {
+     "w": "because",
+     "start": 292.09000000000003,
+     "end": 292.53000000000003
+    },
+    {
+     "w": "you",
+     "start": 292.53000000000003,
+     "end": 292.89000000000004
+    },
+    {
+     "w": "may",
+     "start": 292.89000000000004,
+     "end": 293.04
+    },
+    {
+     "w": "have",
+     "start": 293.04,
+     "end": 293.16
+    },
+    {
+     "w": "some",
+     "start": 293.16,
+     "end": 293.41
+    },
+    {
+     "w": "people",
+     "start": 293.41,
+     "end": 293.79
+    },
+    {
+     "w": "who",
+     "start": 293.79,
+     "end": 293.98
+    },
+    {
+     "w": "are",
+     "start": 293.98,
+     "end": 294.17
+    },
+    {
+     "w": "starting",
+     "start": 294.17,
+     "end": 294.69000000000005
+    },
+    {
+     "w": "with",
+     "start": 294.69000000000005,
+     "end": 295.00000000000006
+    },
+    {
+     "w": "maybe",
+     "start": 295.00000000000006,
+     "end": 295.29
+    },
+    {
+     "w": "a",
+     "start": 295.29,
+     "end": 295.35
+    },
+    {
+     "w": "slightly",
+     "start": 295.35,
+     "end": 295.82000000000005
+    },
+    {
+     "w": "more",
+     "start": 295.82000000000005,
+     "end": 296.06
+    },
+    {
+     "w": "extended",
+     "start": 296.06,
+     "end": 296.53000000000003
+    },
+    {
+     "w": "spine",
+     "start": 296.53000000000003,
+     "end": 296.82000000000005
+    },
+    {
+     "w": "and",
+     "start": 296.82000000000005,
+     "end": 297.00000000000006
+    },
+    {
+     "w": "then",
+     "start": 297.00000000000006,
+     "end": 297.42
+    },
+    {
+     "w": "you",
+     "start": 297.42,
+     "end": 297.6
+    },
+    {
+     "w": "begin",
+     "start": 297.6,
+     "end": 297.71000000000004
+    },
+    {
+     "w": "to",
+     "start": 297.71000000000004,
+     "end": 297.83000000000004
+    },
+    {
+     "w": "see",
+     "start": 297.83000000000004,
+     "end": 298.01000000000005
+    },
+    {
+     "w": "the",
+     "start": 298.01000000000005,
+     "end": 298.19000000000005
+    },
+    {
+     "w": "rotation,",
+     "start": 298.19000000000005,
+     "end": 298.77000000000004
+    },
+    {
+     "w": "but",
+     "start": 298.77000000000004,
+     "end": 298.99
+    },
+    {
+     "w": "they're",
+     "start": 298.99,
+     "end": 299.44000000000005
+    },
+    {
+     "w": "not",
+     "start": 299.44000000000005,
+     "end": 299.70000000000005
+    },
+    {
+     "w": "getting",
+     "start": 299.70000000000005,
+     "end": 300.32000000000005
+    },
+    {
+     "w": "away",
+     "start": 300.32000000000005,
+     "end": 300.67
+    },
+    {
+     "w": "from",
+     "start": 300.67,
+     "end": 301.02000000000004
+    },
+    {
+     "w": "neutral",
+     "start": 301.02000000000004,
+     "end": 302.04
+    },
+    {
+     "w": "versus",
+     "start": 302.04,
+     "end": 302.17
+    },
+    {
+     "w": "starting",
+     "start": 302.17,
+     "end": 302.88000000000005
+    },
+    {
+     "w": "in",
+     "start": 302.88000000000005,
+     "end": 303.06
+    },
+    {
+     "w": "a",
+     "start": 303.06,
+     "end": 303.15000000000003
+    },
+    {
+     "w": "neutral",
+     "start": 303.15000000000003,
+     "end": 303.76000000000005
+    },
+    {
+     "w": "spine",
+     "start": 303.76000000000005,
+     "end": 304.21000000000004
+    },
+    {
+     "w": "and",
+     "start": 304.21000000000004,
+     "end": 304.47
+    },
+    {
+     "w": "maybe",
+     "start": 304.47,
+     "end": 304.97
+    },
+    {
+     "w": "the",
+     "start": 304.97,
+     "end": 305.19000000000005
+    },
+    {
+     "w": "rotation",
+     "start": 305.19000000000005,
+     "end": 306.00000000000006
+    },
+    {
+     "w": "and",
+     "start": 306.00000000000006,
+     "end": 306.19000000000005
+    },
+    {
+     "w": "flexion",
+     "start": 306.19000000000005,
+     "end": 306.64000000000004
+    },
+    {
+     "w": "of",
+     "start": 306.64000000000004,
+     "end": 306.77000000000004
+    },
+    {
+     "w": "the",
+     "start": 306.77000000000004,
+     "end": 306.96000000000004
+    },
+    {
+     "w": "spine",
+     "start": 306.96000000000004,
+     "end": 307.29
+    },
+    {
+     "w": "being",
+     "start": 307.29,
+     "end": 307.62
+    },
+    {
+     "w": "a",
+     "start": 307.62,
+     "end": 307.68
+    },
+    {
+     "w": "little",
+     "start": 307.68,
+     "end": 308.07000000000005
+    },
+    {
+     "w": "bit",
+     "start": 308.07000000000005,
+     "end": 308.46000000000004
+    },
+    {
+     "w": "more",
+     "start": 308.46000000000004,
+     "end": 308.61
+    },
+    {
+     "w": "excessive,",
+     "start": 308.61,
+     "end": 309.24
+    },
+    {
+     "w": "taking",
+     "start": 309.24,
+     "end": 309.63000000000005
+    },
+    {
+     "w": "them",
+     "start": 309.63000000000005,
+     "end": 309.89000000000004
+    },
+    {
+     "w": "into",
+     "start": 309.89000000000004,
+     "end": 310.15000000000003
+    },
+    {
+     "w": "a",
+     "start": 310.15000000000003,
+     "end": 310.21000000000004
+    },
+    {
+     "w": "loaded",
+     "start": 310.21000000000004,
+     "end": 310.72
+    },
+    {
+     "w": "flexed",
+     "start": 310.72,
+     "end": 311.35
+    },
+    {
+     "w": "spine",
+     "start": 311.35,
+     "end": 311.87
+    },
+    {
+     "w": "position.",
+     "start": 311.87,
+     "end": 313.04
+    }
+   ],
+   "cues": [
+    {
+     "kind": "label",
+     "text": "a slightly more extended spine"
+    },
+    {
+     "kind": "label",
+     "text": "they're not getting away from neutral"
+    },
+    {
+     "kind": "label",
+     "text": "a loaded flexed spine position"
+    },
+    {
+     "kind": "chip",
+     "text": "slightly more extended spine"
+    },
+    {
+     "kind": "bullet",
+     "text": "then you begin to see the rotation"
+    },
+    {
+     "kind": "bullet",
+     "text": "they're not getting away from neutral"
+    },
+    {
+     "kind": "chip",
+     "text": "neutral spine"
+    },
+    {
+     "kind": "bullet",
+     "text": "a little bit more excessive"
+    },
+    {
+     "kind": "bullet",
+     "text": "a loaded flexed spine position"
+    }
+   ],
+   "frame": "media/frames/t290.44.jpg",
+   "stills": [
+    {
+     "set": "final-a",
+     "file": "t292.00.jpg",
+     "t": 292,
+     "url": "media/stills/final-a/t292.00.jpg",
+     "mtime": 1795582216000
+    },
+    {
+     "set": "final-review",
+     "file": "f294.jpg",
+     "t": 294,
+     "url": "media/stills/final-review/f294.jpg",
+     "mtime": 1795582164000
+    },
+    {
+     "set": "sheet",
+     "file": "t296.30.jpg",
+     "t": 296.3,
+     "url": "media/stills/sheet/t296.30.jpg",
+     "mtime": 1795492737000
+    },
+    {
+     "set": "tuck-b",
+     "file": "t298.00.jpg",
+     "t": 298,
+     "url": "media/stills/tuck-b/t298.00.jpg",
+     "mtime": 1795579107000
+    },
+    {
+     "set": "notes-b",
+     "file": "t300.00.jpg",
+     "t": 300,
+     "url": "media/stills/notes-b/t300.00.jpg",
+     "mtime": 1795575484000
+    },
+    {
+     "set": "final-review",
+     "file": "f306.jpg",
+     "t": 306,
+     "url": "media/stills/final-review/f306.jpg",
+     "mtime": 1795582164000
+    },
+    {
+     "set": "tuck-c",
+     "file": "t309.50.jpg",
+     "t": 309.5,
+     "url": "media/stills/tuck-c/t309.50.jpg",
+     "mtime": 1795579141000
+    },
+    {
+     "set": "test1",
+     "file": "f310.jpg",
+     "t": 310,
+     "url": "media/stills/test1/f310.jpg",
+     "mtime": 1795583104000
+    }
+   ],
+   "clips": []
+  },
+  {
+   "index": 24,
+   "id": "shows",
+   "text": "I don't know if this shows it. Yep, there it is. Pretty heavy squat. I think I slowed it down.",
+   "lines": [
+    72,
+    75
+   ],
+   "transcript": [
+    "I don't know if this shows it.",
+    "Yep, there it is.",
+    "Pretty heavy squat.",
+    "I think I slowed it down."
+   ],
+   "start": 313.04,
+   "end": 320.12,
+   "lessonStart": 314.76,
+   "lessonEnd": 321.84,
+   "words": [
+    {
+     "w": "I",
+     "start": 313.04,
+     "end": 313.16
+    },
+    {
+     "w": "don't",
+     "start": 313.16,
+     "end": 313.76000000000005
+    },
+    {
+     "w": "know",
+     "start": 313.76000000000005,
+     "end": 314.24
+    },
+    {
+     "w": "if",
+     "start": 314.24,
+     "end": 314.48
+    },
+    {
+     "w": "this",
+     "start": 314.48,
+     "end": 315.50000000000006
+    },
+    {
+     "w": "shows",
+     "start": 315.50000000000006,
+     "end": 315.65000000000003
+    },
+    {
+     "w": "it.",
+     "start": 315.65000000000003,
+     "end": 316.20000000000005
+    },
+    {
+     "w": "Yep,",
+     "start": 316.20000000000005,
+     "end": 316.75000000000006
+    },
+    {
+     "w": "there",
+     "start": 316.75000000000006,
+     "end": 317.31
+    },
+    {
+     "w": "it",
+     "start": 317.31,
+     "end": 317.53000000000003
+    },
+    {
+     "w": "is.",
+     "start": 317.53000000000003,
+     "end": 318.12
+    },
+    {
+     "w": "Pretty",
+     "start": 318.12,
+     "end": 318.43
+    },
+    {
+     "w": "heavy",
+     "start": 318.43,
+     "end": 318.69000000000005
+    },
+    {
+     "w": "squat.",
+     "start": 318.69000000000005,
+     "end": 319.12
+    },
+    {
+     "w": "I",
+     "start": 319.12,
+     "end": 319.16
+    },
+    {
+     "w": "think",
+     "start": 319.16,
+     "end": 319.38000000000005
+    },
+    {
+     "w": "I",
+     "start": 319.38000000000005,
+     "end": 319.42
+    },
+    {
+     "w": "slowed",
+     "start": 319.42,
+     "end": 319.69000000000005
+    },
+    {
+     "w": "it",
+     "start": 319.69000000000005,
+     "end": 319.78000000000003
+    },
+    {
+     "w": "down.",
+     "start": 319.78000000000003,
+     "end": 320.12
+    }
+   ],
+   "cues": [
+    {
+     "kind": "bullet",
+     "text": "pretty heavy squat"
+    }
+   ],
+   "frame": "media/frames/t313.04.jpg",
+   "stills": [
+    {
+     "set": "final-a",
+     "file": "t314.00.jpg",
+     "t": 314,
+     "url": "media/stills/final-a/t314.00.jpg",
+     "mtime": 1795582216000
+    },
+    {
+     "set": "final-a",
+     "file": "t316.00.jpg",
+     "t": 316,
+     "url": "media/stills/final-a/t316.00.jpg",
+     "mtime": 1795582216000
+    },
+    {
+     "set": "final-review",
+     "file": "f318.jpg",
+     "t": 318,
+     "url": "media/stills/final-review/f318.jpg",
+     "mtime": 1795582164000
+    }
+   ],
+   "clips": []
+  },
+  {
+   "index": 25,
+   "id": "friend",
+   "text": "I don't know if that helps, but as we talked about in the practical, this is a good example of a friend of mine's poor video that she's quite a pretty low with no rotation hardly at all until she was well below parallel.",
+   "lines": [
+    76,
+    78
+   ],
+   "transcript": [
+    "I don't know if that helps, but as we talked about in the practical, this is a good example",
+    "of a friend of mine's poor video that she's quite a pretty low with no rotation hardly",
+    "at all until she was well below parallel."
+   ],
+   "start": 320.12,
+   "end": 338.62,
+   "lessonStart": 321.84,
+   "lessonEnd": 340.34,
+   "words": [
+    {
+     "w": "I",
+     "start": 320.12,
+     "end": 320.23
+    },
+    {
+     "w": "don't",
+     "start": 320.23,
+     "end": 320.81
+    },
+    {
+     "w": "know",
+     "start": 320.81,
+     "end": 321.28000000000003
+    },
+    {
+     "w": "if",
+     "start": 321.28000000000003,
+     "end": 321.51000000000005
+    },
+    {
+     "w": "that",
+     "start": 321.51000000000005,
+     "end": 322.56
+    },
+    {
+     "w": "helps,",
+     "start": 322.56,
+     "end": 322.79
+    },
+    {
+     "w": "but",
+     "start": 322.79,
+     "end": 323.14000000000004
+    },
+    {
+     "w": "as",
+     "start": 323.14000000000004,
+     "end": 323.37
+    },
+    {
+     "w": "we",
+     "start": 323.37,
+     "end": 323.6
+    },
+    {
+     "w": "talked",
+     "start": 323.6,
+     "end": 324.3
+    },
+    {
+     "w": "about",
+     "start": 324.3,
+     "end": 324.88000000000005
+    },
+    {
+     "w": "in",
+     "start": 324.88000000000005,
+     "end": 325.11
+    },
+    {
+     "w": "the",
+     "start": 325.11,
+     "end": 325.46000000000004
+    },
+    {
+     "w": "practical,",
+     "start": 325.46000000000004,
+     "end": 326.74
+    },
+    {
+     "w": "this",
+     "start": 326.74,
+     "end": 327.21000000000004
+    },
+    {
+     "w": "is",
+     "start": 327.21000000000004,
+     "end": 327.44000000000005
+    },
+    {
+     "w": "a",
+     "start": 327.44000000000005,
+     "end": 327.55
+    },
+    {
+     "w": "good",
+     "start": 327.55,
+     "end": 328.49
+    },
+    {
+     "w": "example",
+     "start": 328.49,
+     "end": 328.96000000000004
+    },
+    {
+     "w": "of",
+     "start": 328.96000000000004,
+     "end": 329.12
+    },
+    {
+     "w": "a",
+     "start": 329.12,
+     "end": 329.20000000000005
+    },
+    {
+     "w": "friend",
+     "start": 329.20000000000005,
+     "end": 329.67
+    },
+    {
+     "w": "of",
+     "start": 329.67,
+     "end": 329.83000000000004
+    },
+    {
+     "w": "mine's",
+     "start": 329.83000000000004,
+     "end": 330.3
+    },
+    {
+     "w": "poor",
+     "start": 330.3,
+     "end": 330.62
+    },
+    {
+     "w": "video",
+     "start": 330.62,
+     "end": 331.33000000000004
+    },
+    {
+     "w": "that",
+     "start": 331.33000000000004,
+     "end": 331.56
+    },
+    {
+     "w": "she's",
+     "start": 331.56,
+     "end": 331.72
+    },
+    {
+     "w": "quite",
+     "start": 331.72,
+     "end": 332.1
+    },
+    {
+     "w": "a",
+     "start": 332.1,
+     "end": 332.19000000000005
+    },
+    {
+     "w": "pretty",
+     "start": 332.19000000000005,
+     "end": 332.66
+    },
+    {
+     "w": "low",
+     "start": 332.66,
+     "end": 332.90000000000003
+    },
+    {
+     "w": "with",
+     "start": 332.90000000000003,
+     "end": 333.22
+    },
+    {
+     "w": "no",
+     "start": 333.22,
+     "end": 333.38000000000005
+    },
+    {
+     "w": "rotation",
+     "start": 333.38000000000005,
+     "end": 334.01000000000005
+    },
+    {
+     "w": "hardly",
+     "start": 334.01000000000005,
+     "end": 334.56
+    },
+    {
+     "w": "at",
+     "start": 334.56,
+     "end": 334.78000000000003
+    },
+    {
+     "w": "all",
+     "start": 334.78000000000003,
+     "end": 335.11
+    },
+    {
+     "w": "until",
+     "start": 335.11,
+     "end": 335.67
+    },
+    {
+     "w": "she",
+     "start": 335.67,
+     "end": 336.00000000000006
+    },
+    {
+     "w": "was",
+     "start": 336.00000000000006,
+     "end": 336.33000000000004
+    },
+    {
+     "w": "well",
+     "start": 336.33000000000004,
+     "end": 337.16
+    },
+    {
+     "w": "below",
+     "start": 337.16,
+     "end": 337.34000000000003
+    },
+    {
+     "w": "parallel.",
+     "start": 337.34000000000003,
+     "end": 338.62
+    }
+   ],
+   "cues": [
+    {
+     "kind": "label",
+     "text": "no rotation hardly at all"
+    },
+    {
+     "kind": "label",
+     "text": "well below parallel"
+    },
+    {
+     "kind": "bullet",
+     "text": "no rotation hardly at all until she was well below parallel"
+    }
+   ],
+   "frame": "media/frames/t320.12.jpg",
+   "stills": [
+    {
+     "set": "final-review",
+     "file": "f330.jpg",
+     "t": 330,
+     "url": "media/stills/final-review/f330.jpg",
+     "mtime": 1795582165000
+    },
+    {
+     "set": "sheet",
+     "file": "t333.30.jpg",
+     "t": 333.3,
+     "url": "media/stills/sheet/t333.30.jpg",
+     "mtime": 1795492737000
+    },
+    {
+     "set": "deep-check",
+     "file": "t335.10.jpg",
+     "t": 335.1,
+     "url": "media/stills/deep-check/t335.10.jpg",
+     "mtime": 1795520493000
+    },
+    {
+     "set": "tuck-b",
+     "file": "t338.00.jpg",
+     "t": 338,
+     "url": "media/stills/tuck-b/t338.00.jpg",
+     "mtime": 1795579107000
+    }
+   ],
+   "clips": []
+  },
+  {
+   "index": 26,
+   "id": "call",
+   "text": "So this type of judgment is your call, but you do need to realize there are issues.",
+   "lines": [
+    79,
+    79
+   ],
+   "transcript": [
+    "So this type of judgment is your call, but you do need to realize there are issues."
+   ],
+   "start": 338.62,
+   "end": 348.2799999999999,
+   "lessonStart": 340.34,
+   "lessonEnd": 349.9999999999999,
+   "words": [
+    {
+     "w": "So",
+     "start": 338.62,
+     "end": 338.89000000000004
+    },
+    {
+     "w": "this",
+     "start": 338.89000000000004,
+     "end": 339.44000000000005
+    },
+    {
+     "w": "type",
+     "start": 339.44000000000005,
+     "end": 339.99
+    },
+    {
+     "w": "of",
+     "start": 339.99,
+     "end": 341.08000000000004
+    },
+    {
+     "w": "judgment",
+     "start": 341.08000000000004,
+     "end": 341.36
+    },
+    {
+     "w": "is",
+     "start": 341.36,
+     "end": 341.63000000000005
+    },
+    {
+     "w": "your",
+     "start": 341.63000000000005,
+     "end": 342.21000000000004
+    },
+    {
+     "w": "call,",
+     "start": 342.21000000000004,
+     "end": 343.04
+    },
+    {
+     "w": "but",
+     "start": 343.04,
+     "end": 343.41
+    },
+    {
+     "w": "you",
+     "start": 343.41,
+     "end": 343.82000000000005
+    },
+    {
+     "w": "do",
+     "start": 343.82000000000005,
+     "end": 344.15000000000003
+    },
+    {
+     "w": "need",
+     "start": 344.15000000000003,
+     "end": 344.64000000000004
+    },
+    {
+     "w": "to",
+     "start": 344.64000000000004,
+     "end": 344.91
+    },
+    {
+     "w": "realize",
+     "start": 344.91,
+     "end": 345.87
+    },
+    {
+     "w": "there",
+     "start": 345.87,
+     "end": 346.55
+    },
+    {
+     "w": "are",
+     "start": 346.55,
+     "end": 346.99
+    },
+    {
+     "w": "issues.",
+     "start": 346.99,
+     "end": 348.2799999999999
+    }
+   ],
+   "cues": [
+    {
+     "kind": "bullet",
+     "text": "this type of judgment is your call"
+    },
+    {
+     "kind": "bullet",
+     "text": "you do need to realize there are issues"
+    }
+   ],
+   "frame": "media/frames/t338.62.jpg",
+   "stills": [
+    {
+     "set": "test1",
+     "file": "f340.jpg",
+     "t": 340,
+     "url": "media/stills/test1/f340.jpg",
+     "mtime": 1795583104000
+    },
+    {
+     "set": "final-review",
+     "file": "f342.jpg",
+     "t": 342,
+     "url": "media/stills/final-review/f342.jpg",
+     "mtime": 1795582165000
+    },
+    {
+     "set": "stage-full",
+     "file": "f345.jpg",
+     "t": 345,
+     "url": "media/stills/stage-full/f345.jpg",
+     "mtime": 1795536047000
+    },
+    {
+     "set": "sheet",
+     "file": "t346.30.jpg",
+     "t": 346.3,
+     "url": "media/stills/sheet/t346.30.jpg",
+     "mtime": 1795492737000
+    }
+   ],
+   "clips": []
+  }
+ ],
+ "assets": {
+  "source": [
+   {
+    "name": "theory-m3l06-p3-screenrec-211126-a.mp4",
+    "what": "screen recording of the lesson player, Croatian captions burned in, the lecturer keyed onto his slide; the cutout comes from here",
+    "seconds": 498,
+    "bytes": 25092878,
+    "ok": true
+   },
+   {
+    "name": "theory-m3l06-p3-screenrec-211126-b.mp4",
+    "what": "the second recording, from about 5:00 to the end of the part",
+    "seconds": 498,
+    "bytes": 24979283,
+    "ok": true
+   },
+   {
+    "name": "M3-L06-squat-p3.wav",
+    "what": "the lesson audio the voice is cut from",
+    "seconds": null,
+    "bytes": null,
+    "ok": false
+   },
+   {
+    "name": "M3-L06-squat-p3.txt",
+    "what": "the lesson transcript, 192 lines; every word on screen comes from it",
+    "ok": true
+   }
+  ],
+  "library": [
+   {
+    "name": "BodyParts3D bones",
+    "what": "1369 parts in the part-of list, 2906 in the is-a list; the skeletons are built from these",
+    "ok": true
+   },
+   {
+    "name": "BodyParts3D muscles",
+    "what": "the same source; the stills test cut them into layers (three films, 26 Nov)",
+    "ok": true
+   },
+   {
+    "name": "Licence",
+    "what": "the bone and muscle files are under CC BY-SA 2.1 Japan; the email to the licensor is on the theory card",
+    "ok": true
+   },
+   {
+    "name": "Motion",
+    "what": "back-squat: measured clips that time every descent",
+    "ok": true
+   },
+   {
+    "name": "The lecturer, cut out",
+    "what": "10491 frames matted from the screen recording",
+    "ok": true
+   },
+   {
+    "name": "Slide words",
+    "what": "read off his two slides in the recording: \"BAR PLACEMENT and SHOULDER AVAILABILITY\" and \"FRONT SQUAT\" with four bullets",
+    "ok": true
+   }
+  ],
+  "missing": [
+   {
+    "name": "Green-screen footage",
+    "what": "asked of the COO 24 Nov; not arrived"
+   },
+   {
+    "name": "The PowerPoint",
+    "what": "the slides for the module; not arrived"
+   },
+   {
+    "name": "Diagrams, and the notes on what each shows",
+    "what": "not arrived"
+   }
+  ],
+  "films": [
+   {
+    "file": "theory-sample-241126-test1-251126-proxy720.mp4",
+    "url": "media/clips/theory-sample-241126-test1-251126-proxy720.mp4",
+    "size": 14447199,
+    "mtime": 1795583072000,
+    "from": null,
+    "to": null,
+    "set": null,
+    "full": true
+   },
+   {
+    "file": "theory-sample-241126-stage-tilt-proxy720.mp4",
+    "url": "media/clips/theory-sample-241126-stage-tilt-proxy720.mp4",
+    "size": 14414758,
+    "mtime": 1795579946000,
+    "from": null,
+    "to": null,
+    "set": null,
+    "full": true
+   },
+   {
+    "file": "theory-sample-241126-stage-notes-proxy720.mp4",
+    "url": "media/clips/theory-sample-241126-stage-notes-proxy720.mp4",
+    "size": 13548625,
+    "mtime": 1795576323000,
+    "from": null,
+    "to": null,
+    "set": null,
+    "full": true
+   },
+   {
+    "file": "theory-sample-241126-stage-proxy720.mp4",
+    "url": "media/clips/theory-sample-241126-stage-proxy720.mp4",
+    "size": 13071584,
+    "mtime": 1795536080000,
+    "from": null,
+    "to": null,
+    "set": null,
+    "full": true
+   },
+   {
+    "file": "theory-sample-241126-proxy720.mp4",
+    "url": "media/clips/theory-sample-241126-proxy720.mp4",
+    "size": 14400435,
+    "mtime": 1795521623000,
+    "from": null,
+    "to": null,
+    "set": null,
+    "full": true
+   }
+  ]
+ },
+ "jobs": [],
+ "exportedAt": "2026-11-27T01:02:29.777Z"
+}

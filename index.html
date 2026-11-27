@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theory builder</title>
+<link rel="stylesheet" href="fonts/archivo/archivo.css">
+<style>
+@font-face { font-family: 'Lora'; src: url(fonts/Lora-Variable.ttf) format('truetype'); font-weight: 400 700; font-display: swap; }
+:root { --blue: #001A70; --orange: #FF7F12; --field: #F4F2ED; --card: #FFFFFF; --ink: #1B1F2A; --mute: #6B6F7A; --line: #E2DED5; --soft: #F8F6F1; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--field); color: var(--ink); font-family: 'Archivo', system-ui, sans-serif; font-size: 15px; line-height: 1.45; }
+a { color: var(--blue); }
+header { position: sticky; top: 0; z-index: 5; background: var(--field); border-bottom: 1px solid var(--line); padding: 14px 24px; display: flex; gap: 18px; align-items: baseline; flex-wrap: wrap; }
+header h1 { font-size: 17px; margin: 0; color: var(--blue); font-weight: 700; letter-spacing: .01em; }
+header .lesson { color: var(--mute); }
+header .tag { font-size: 12px; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line); color: var(--mute); background: var(--card); }
+header .tag.live { border-color: var(--blue); color: var(--blue); }
+header .status { margin-left: auto; font-size: 13px; color: var(--mute); max-width: 48ch; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+header .status.busy::before { content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--orange); margin-right: 8px; animation: pulse 1.2s infinite; }
+@keyframes pulse { 50% { opacity: .3; } }
+main { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 24px; padding: 20px 24px 60px; max-width: 1400px; margin: 0 auto; }
+@media (max-width: 900px) { main { grid-template-columns: 1fr; padding: 16px; } aside { position: static; max-height: none; } }
+.section { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; display: grid; grid-template-columns: minmax(0, 1fr) 200px; gap: 18px; }
+@media (max-width: 640px) { .section { grid-template-columns: 1fr; } }
+.section .n { font-size: 12px; color: var(--mute); display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
+.section .n b { color: var(--blue); font-weight: 700; }
+.words { font-family: 'Lora', Georgia, serif; font-size: 17px; line-height: 1.5; color: var(--ink); margin: 0 0 10px; }
+.words .w { cursor: default; } .words .w:hover { background: #FFE9D6; }
+.lines { font-size: 12px; color: var(--mute); margin-bottom: 10px; }
+.lines details summary { cursor: pointer; } .lines pre { white-space: pre-wrap; font: inherit; margin: 6px 0 0; color: var(--ink); background: var(--soft); padding: 8px 10px; border-radius: 6px; }
+.cues { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 10px; }
+.cue { font-size: 12.5px; padding: 3px 9px; border-radius: 6px; background: var(--soft); border: 1px solid var(--line); }
+.cue i { font-style: normal; color: var(--mute); margin-right: 6px; font-size: 11px; text-transform: uppercase; letter-spacing: .04em; }
+.cue.label { border-color: #C9D0EA; } .cue.bullet, .cue.chip { background: #EEF1FA; border-color: #C9D0EA; } .cue.chip { color: var(--blue); font-weight: 600; } .cue.coo { border-color: #F9D3B8; background: #FFF3E9; } .cue.title, .cue\.key.line { background: #FFF; }
+.none { font-size: 13px; color: var(--mute); }
+.media { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; margin-top: 6px; }
+.media figure { margin: 0; width: 148px; } .media img, .media video { width: 100%; border-radius: 6px; border: 1px solid var(--line); background: #000; display: block; }
+.media figcaption { font-size: 11px; color: var(--mute); margin-top: 3px; line-height: 1.3; }
+.media figure.big { width: 300px; }
+.side { display: flex; flex-direction: column; gap: 10px; }
+.frame img { width: 100%; border-radius: 6px; border: 1px solid var(--line); display: block; background: #222; }
+.frame figcaption { font-size: 11px; color: var(--mute); margin-top: 3px; }
+.actions { display: flex; flex-direction: column; gap: 6px; }
+button { font: inherit; font-size: 13px; padding: 7px 10px; border-radius: 7px; border: 1px solid var(--blue); background: var(--blue); color: #fff; cursor: pointer; text-align: left; }
+button.quiet { background: var(--card); color: var(--blue); }
+button:disabled { opacity: .45; cursor: default; }
+.actions input { font: inherit; font-size: 13px; width: 70px; padding: 5px 7px; border: 1px solid var(--line); border-radius: 6px; }
+.actions .row { display: flex; gap: 6px; align-items: center; }
+.job { font-size: 12px; color: var(--mute); white-space: pre-wrap; background: var(--soft); border-radius: 6px; padding: 6px 8px; max-height: 110px; overflow: auto; }
+.job.failed { color: #A33; }
+aside { position: sticky; top: 64px; align-self: start; max-height: calc(100vh - 80px); overflow: auto; }
+aside h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--mute); margin: 18px 0 8px; font-weight: 600; }
+aside h2:first-child { margin-top: 0; }
+.asset { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; margin-bottom: 8px; font-size: 13px; }
+.asset b { display: block; font-weight: 600; color: var(--ink); }
+.asset .what { color: var(--mute); margin-top: 2px; }
+.asset.missing { border-style: dashed; background: transparent; }
+.asset .ok { float: right; font-size: 11px; color: #2B7A4B; } .asset .no { float: right; font-size: 11px; color: #A33; }
+.films a { display: block; font-size: 13px; margin: 3px 0; }
+.toc { position: fixed; left: 0; bottom: 0; right: 0; background: var(--card); border-top: 1px solid var(--line); padding: 8px 16px; display: none; gap: 6px; overflow-x: auto; }
+dialog { border: 0; border-radius: 10px; padding: 0; max-width: 92vw; background: #000; }
+dialog img, dialog video { max-width: 92vw; max-height: 88vh; display: block; }
+dialog::backdrop { background: rgba(0,0,0,.6); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Theory builder</h1>
+  <span class="lesson" id="lesson"></span>
+  <span class="tag">Jacob's build, not a plan</span>
+  <span class="tag" id="mode">…</span>
+  <span class="status" id="status"></span>
+</header>
+<main>
+  <div id="sections"></div>
+  <aside id="assets"></aside>
+</main>
+<dialog id="zoom"></dialog>
+<script>
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const mmss = t => { const m = Math.floor(t / 60), s = Math.floor(t % 60); return `${m}:${String(s).padStart(2, '0')}`; };
+const mb = b => (b / 1e6).toFixed(b > 1e7 ? 0 : 1) + ' MB';
+let LIVE = false, M = null, polling = null;
+
+async function load() {
+  try { const r = await fetch('/api/module'); if (!r.ok) throw 0; M = await r.json(); LIVE = true; }
+  catch { const r = await fetch('module.json'); M = await r.json(); LIVE = false; }
+  $('#mode').textContent = LIVE ? 'live: renders through the sample builder' : 'published copy: what was rendered on ' + (M.exportedAt || '').slice(0, 10);
+  $('#mode').classList.toggle('live', LIVE);
+  $('#lesson').textContent = `${M.lesson} · part 3, the first ${mmss(M.duration)} · ${M.sections.length} sections`;
+  render();
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  if (LIVE) poll();
+}
+
+function render() {
+  $('#sections').innerHTML = M.sections.map(section).join('');
+  $('#assets').innerHTML = assets();
+}
+
+const cueOrder = { title: 0, 'key line': 1, chip: 2, bullet: 3, coo: 4, label: 5 };
+const cueName = { title: 'slide title', 'key line': 'key line', chip: 'figure name', bullet: 'bullet', coo: "COO's note", label: 'label' };
+function section(s) {
+  const cues = [...s.cues].sort((a, b) => cueOrder[a.kind] - cueOrder[b.kind]);
+  const stills = s.stills.slice(-6), clips = s.clips.slice(0, 3);
+  return `<article class="section" id="s-${s.id}" data-id="${s.id}">
+  <div>
+    <div class="n"><b>${s.index}</b><span>${mmss(s.start)} to ${mmss(s.end)} on the sample's clock</span><span>${mmss(s.lessonStart)} to ${mmss(s.lessonEnd)} in the lesson</span><span>${(s.end - s.start).toFixed(1)} s</span></div>
+    <p class="words">${s.words.length ? s.words.map(w => `<span class="w" title="${w.start.toFixed(2)} s">${esc(w.w)}</span>`).join(' ') : esc(s.text)}</p>
+    <div class="lines"><details><summary>Transcript lines ${s.lines[0]}${s.lines[1] !== s.lines[0] ? ' to ' + s.lines[1] : ''}</summary><pre>${esc(s.transcript.join('\n'))}</pre></details></div>
+    <div class="cues">${cues.length ? cues.map(c => `<span class="cue ${c.kind.replace(' ', '.')}"><i>${cueName[c.kind] || c.kind}</i>${esc(c.text)}</span>`).join('') : '<span class="none">Nothing of his goes on screen in this stretch beyond the captions: him, the figures as they stand, and the study column as it was.</span>'}</div>
+    <div class="media">
+      ${stills.map(x => `<figure><img loading="lazy" src="${x.url}" alt="" onclick="zoom('${x.url}')"><figcaption>still at ${x.t.toFixed(1)} s · set ${esc(x.set)}</figcaption></figure>`).join('')}
+      ${clips.map(c => `<figure class="big"><video src="${c.url}" controls preload="none" playsinline></video><figcaption>${c.from}–${c.to} s · set ${esc(c.set)} · ${mb(c.size)}</figcaption></figure>`).join('')}
+      ${!stills.length && !clips.length ? '<span class="none">Not rendered yet for this stretch.</span>' : ''}
+    </div>
+    <div class="job" id="job-${s.id}" hidden></div>
+  </div>
+  <div class="side">
+    <figure class="frame"><img loading="lazy" src="${s.frame}" alt="" onclick="zoom('${s.frame}')"><figcaption>The screen recording at ${mmss(s.lessonStart)}: his slide, and him keyed onto it</figcaption></figure>
+    <div class="actions">
+      <div class="row"><button class="quiet" ${LIVE ? '' : 'disabled'} onclick="still('${s.id}')">Still at</button><input type="number" step="0.5" min="0" id="t-${s.id}" value="${(Math.round(s.start * 2) / 2).toFixed(1)}"><span class="none">s</span></div>
+      <button ${LIVE ? '' : 'disabled'} onclick="renderSection('${s.id}')">Render this section (${Math.round(s.end - s.start)} s of film)</button>
+      ${LIVE ? '' : '<span class="none">Rendering runs on the drive, not from this copy.</span>'}
+    </div>
+  </div>
+</article>`;
+}
+
+function assets() {
+  const A = M.assets;
+  const row = a => `<div class="asset${a.ok === false ? ' missing' : ''}"><span class="${a.ok === false ? 'no' : 'ok'}">${a.ok === false ? 'not on the drive' : a.ok === true ? 'on the drive' : ''}</span><b>${esc(a.name)}</b><div class="what">${esc(a.what)}${a.seconds ? ` · ${mmss(a.seconds)}` : ''}${a.bytes ? ` · ${mb(a.bytes)}` : ''}</div></div>`;
+  return `<h2>Source for this module</h2>${A.source.map(row).join('')}
+  <h2>Library</h2>${A.library.map(row).join('')}
+  <h2>Not yet arrived</h2>${A.missing.map(a => `<div class="asset missing"><b>${esc(a.name)}</b><div class="what">${esc(a.what)}</div></div>`).join('')}
+  <h2>Full films so far</h2><div class="asset films">${A.films.length ? A.films.map(f => `<a href="${f.url}" target="_blank">${esc(f.file.replace('theory-sample-241126', 'sample').replace('.mp4', ''))} · ${mb(f.size)}</a>`).join('') : '<span class="none">none</span>'}</div>`;
+}
+
+function zoom(url) { const d = $('#zoom'); d.innerHTML = /\.mp4$/.test(url) ? `<video src="${url}" controls autoplay playsinline></video>` : `<img src="${url}" alt="">`; d.showModal(); d.onclick = () => d.close(); }
+
+async function still(id) { const s = M.sections.find(x => x.id === id); const t = Number($('#t-' + id).value);
+  const r = await fetch('/api/still', { method: 'POST', body: JSON.stringify({ t }) }); const j = await r.json(); if (j.error) return alert(j.error); j.section = id; track(j); }
+async function renderSection(id) { const s = M.sections.find(x => x.id === id);
+  const r = await fetch('/api/render', { method: 'POST', body: JSON.stringify({ from: s.start, to: s.end }) }); const j = await r.json(); if (j.error) return alert(j.error); j.section = id; track(j); }
+
+const mine = {};
+function track(j) { mine[j.id] = j.section; poll(); }
+async function poll() {
+  const jobs = await (await fetch('/api/jobs')).json();
+  const active = jobs.filter(j => j.state === 'queued' || j.state === 'running');
+  const st = $('#status'); st.classList.toggle('busy', active.length > 0);
+  st.textContent = active.length ? `${active.length === 1 ? 'The sample builder is' : active.length + ' runs queued; the sample builder is'} ${active[0].state} ${active[0].kind === 'still' ? 'a still at ' + active[0].t + ' s' : 'a render, ' + active[0].from + ' to ' + active[0].to + ' s'}` : jobs.length ? 'The sample builder is idle' : '';
+  for (const j of jobs) { const id = mine[j.id] || sectionFor(j); if (!id) continue; const el = $('#job-' + id); if (!el) continue; el.hidden = false; el.classList.toggle('failed', j.state === 'failed');
+    const secs = j.endedAt ? ((j.endedAt - j.startedAt) / 1000).toFixed(0) + ' s' : j.startedAt ? ((Date.now() - j.startedAt) / 1000).toFixed(0) + ' s so far' : 'waiting';
+    const head = `${j.kind === 'still' ? 'Still at ' + j.t + ' s' : 'Render ' + j.from + ' to ' + j.to + ' s'}: ${j.state} (${secs})`;
+    el.textContent = head + (j.state === 'running' || j.state === 'failed' ? '\n' + (j.tail || '').trim() : '');
+    if (j.state === 'done' && j.result && !el.dataset.shown) { el.dataset.shown = 1;
+      const media = $(`#s-${id} .media`); const none = media.querySelector('.none'); if (none) none.remove();
+      if (media.querySelector(`[src="${j.result}"]`)) continue;
+      media.insertAdjacentHTML('afterbegin', j.kind === 'still' ? `<figure><img src="${j.result}" alt="" onclick="zoom('${j.result}')"><figcaption>still at ${j.t} s · set builder · new</figcaption></figure>` : `<figure class="big"><video src="${j.result}" controls autoplay muted playsinline></video><figcaption>${j.from}–${j.to} s · set builder · new</figcaption></figure>`); } }
+  clearTimeout(polling); polling = setTimeout(poll, active.length ? 2000 : 6000);
+}
+function sectionFor(j) { const t = j.kind === 'still' ? j.t : j.from; const s = M.sections.find(x => t >= x.start - .01 && t < x.end); return s && s.id; }
+load();
+</script>
+</body>
+</html>
